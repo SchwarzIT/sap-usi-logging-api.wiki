@@ -19,3 +19,9 @@ When evaluating the customizing entries, the following priorities apply:
 | 2        | Entries for non-inherited interfaces of the exception class (e.g. IF_T100_MESSAGE) |
 | 3        | Entries for the superclass (recursive check)                                       |
 | 4        | If nothing else could be found, /USI/CL_BAL_EM_OTR will be used as a fallback      |
+
+# Defaults
+If no suitable customizing can be found, the following default values will be applied.
+| Fieldname    | Default            |
+| ------------ | ------------------ |
+| MAPPER_CLASS | /USI/CL_BAL_EM_OTR |
