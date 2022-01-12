@@ -49,7 +49,9 @@ ENDENHANCEMENT.
 ```
 The advantage of this method is, that you do not need a modification.
 
-The disadvantage ist, that implicit enhancements are bound to exaclty one master program and the include might be used in more than one master program (Depends on your release). Failing to create one enhancement for every master program might result in obsolete additional data not being deleted.
+The disadvantage ist, that implicit enhancements are bound to exaclty one master program and the include might be used in more than one master program (Depends on your release). Failing to create one enhancement for every master program might result in obsolete additional data not being deleted. 
+
+**CAUTION**: If SAP should ever deliver a new report that includes LSBAL_DBF07, an additional implicit extension would be needed. If you decide to use an implicit enhancement, the include should be checked after each SP update to be on the safe side.
 
 ## Option #2: Modification
 You can add the same code at the same position using a small modification.
