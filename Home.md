@@ -1,7 +1,6 @@
 [![SIT](https://img.shields.io/badge/SIT-About%20us-%236e1e6e)](https://it.schwarz)
 [![USI](https://img.shields.io/badge/USI-More%20Software-blue)](https://github.com/SchwarzIT/sap-usi)
-# USI Logging API
-This reusable component allows the creation of complete, comprehensive logs with almost no effort and extends SAP's standard logging API by powerful features.
+The USI Logging API allows the creation of complete, comprehensive logs with almost no effort and extends SAP's standard logging API by powerful features.
 
 Logging error situations instead of debugging them can:
 * significantly reduce support efforts
