@@ -12,7 +12,8 @@
 
 * [General Information][URL_CUST_GINF]
 * [Exception Mappers][URL_CUST_CXMP]
-* [Retention times for logs][URL_CUST_RTTM]
+* Log Levels
+  * [Retention times for logs][URL_CUST_RTTM]
 </details>
 
 
