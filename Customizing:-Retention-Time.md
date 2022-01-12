@@ -15,6 +15,10 @@ You can maintain the retention periods for your logs in table /USI/BAL_LV_RTIM.
 | RETENTION_TIME  | `Data`    |                 | Retention time in days. Expiration date = SY-DATUM + X.                                      |
 | NO_EARLY_DELETE | `Data`    |                 | If set, deleting the log before the expiration date is forbidden (Affects transaction SLG2). |
 
-
-
+# Defaults
+If no suitable customizing can be found, the following default values will be applied.
+| Fieldname       | Default    |
+| --------------- | ---------- |
+| RETENTION_TIME  | 14         |
+| NO_EARLY_DELETE | ABAP_FALSE |
 
