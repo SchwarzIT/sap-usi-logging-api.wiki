@@ -15,7 +15,7 @@ You can change these settings directly in the productive system.
 | LOG_OBJECT | `Filter`  | 1               | Log object                                                                                         |
 | SUB_OBJECT | `Filter`  | 2               | Sub object                                                                                         |
 | LOG_LEVEL  | `Data`    |                 | Assigned Log-Level                                                                                 |
-| AUTO_SAVE  | `Data`    |                 | ABAP_TRUE will overwrite [/USI/BAL_LV_LOBJ-AUTO_SAVE_PACKAGE_SIZE][LINK_PRODUCT_LOG_LEVEL] with 1. |
+| AUTO_SAVE  | `Data`    |                 | ABAP_TRUE: Overwrite [/USI/BAL_LV_LOBJ-AUTO_SAVE_PACKAGE_SIZE][LINK_PRODUCT_LOG_LEVEL] with 1      |
 
 # Defaults
 If no suitable customizing can be found, the following default values will be applied.
