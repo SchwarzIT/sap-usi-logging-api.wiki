@@ -1,4 +1,4 @@
-[HOME][URL_HOME]
+[[HOME|Home]]
 
 <details><summary>Installation Guide</summary>
 
@@ -12,7 +12,7 @@
 
 * [General Information][URL_CUST_GINF]
 * [Exception Mappers][URL_CUST_CXMP]
-* [Log Levels][URL_CUST_LOGL]
+* [[Log Levels|Customizing:-Log-Levels]]
   * [Product-specific Log Level][URL_CUST_LVPR]
   * [Relevant Data containers][URL_CUST_DCON]
   * [Retention time][URL_CUST_RTTM]
@@ -29,8 +29,7 @@
 
 [URL_CUST_GINF]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-General-Information
 [URL_CUST_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Exception-Mappers
-[URL_CUST_LOGL]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Log-Levels
+[URL_CUST_LOGL]: [[Customizing:-Log-Levels]]
 [URL_CUST_LVPR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Product-specific-Log-Level
 [URL_CUST_RTTM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Retention-Time
 [URL_CUST_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Relevant-Data-Containers
-
