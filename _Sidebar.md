@@ -2,34 +2,18 @@
 
 <details><summary>Installation Guide</summary>
 
-* [Dependencies][URL_INSTALL_DPND]
-* [Integrate deletion logic][URL_INSTALL_DELE]
-* [Schedule periodic jobs][URL_INSTALL_JOBS]
-* [Maintain Basic Customizing][URL_INSTALL_CUST]
+* [[Dependencies|Installation-Guide:-Dependencies]]
+* [[Integrate deletion logic|Installation-Guide:-Integrate-deletion-logic]]
+* [[Schedule periodic jobs|Installation-Guide:-Schedule-periodic-jobs]]
+* [[Maintain Basic Customizing|Installation-Guide:-Maintain-Basic-Customizing]]
 </details>
 
 <details><summary>Customizing</summary>
 
-* [General Information][URL_CUST_GINF]
-* [Exception Mappers][URL_CUST_CXMP]
+* [[General Information|Customizing:-General-Information]]
+* [[Exception Mappers|Customizing:-Exception-Mappers]]
 * [[Log Levels|Customizing:-Log-Levels]]
-  * [Product-specific Log Level][URL_CUST_LVPR]
-  * [Relevant Data containers][URL_CUST_DCON]
-  * [Retention time][URL_CUST_RTTM]
+  * [[Product-specific Log Level|Customizing:-Product-specific-Log-Level]]
+  * [[Relevant Data containers|Customizing:-Relevant-Data-Containers]]
+  * [[Retention time|Customizing:-Retention-Time]]
 </details>
-
-
-
-[URL_HOME]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki
-
-[URL_INSTALL_DPND]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Installation-Guide:-Dependencies
-[URL_INSTALL_DELE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Installation-Guide:-Integrate-deletion-logic
-[URL_INSTALL_JOBS]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Installation-Guide:-Schedule-periodic-jobs
-[URL_INSTALL_CUST]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Installation-Guide:-Maintain-Basic-Customizing
-
-[URL_CUST_GINF]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-General-Information
-[URL_CUST_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Exception-Mappers
-[URL_CUST_LOGL]: [[Customizing:-Log-Levels]]
-[URL_CUST_LVPR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Product-specific-Log-Level
-[URL_CUST_RTTM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Retention-Time
-[URL_CUST_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Relevant-Data-Containers
