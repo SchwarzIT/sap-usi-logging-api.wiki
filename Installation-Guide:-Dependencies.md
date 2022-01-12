@@ -1,4 +1,3 @@
-# Dependencies
 The logging API is using the following components.
 | Used Component            | Required Version | Description                                                 |
 | ------------------------- | ---------------- | ----------------------------------------------------------- |
