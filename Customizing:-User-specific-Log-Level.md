@@ -2,7 +2,7 @@
 Table name:     /USI/BAL_LV_USER<br />
 Maintained via: SM30
 
-If the default logger settings are not producing a log, that is verbose enough to analyze an issue, they can be overwritten as a current setting.
+If the [product-specific logger settings][LINK_PRODUCT_LOG_LEVEL] are not producing a log, that is verbose enough to analyze an issue, they can be overwritten as a current setting.
 
 You can change these settings directly in the productive system.
 
