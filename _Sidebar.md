@@ -27,4 +27,4 @@
 
 [URL_CUST_GINF]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-General-Information
 [URL_CUST_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Exception-Mappers
-[URL_CUST_RTTM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Retention-Time-for-logs
+[URL_CUST_RTTM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Retention-Time
