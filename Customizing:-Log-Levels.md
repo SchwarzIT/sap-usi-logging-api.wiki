@@ -1,5 +1,5 @@
 # Gereral Information
-The Log Level controls the bahavior of the log-writer at runtime.
+The Log Level controls the behavior of the log-writer at runtime.
 
 # What are Log Levels?
 "Log Levels" are a custom construct, that strongly correlates with the "Problem Classes" used by SAPs standard logging API to express the severity of a log message.
