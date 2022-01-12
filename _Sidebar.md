@@ -11,6 +11,7 @@
 <details><summary>Customizing</summary>
 
 * [General Information][URL_CUST_GINF]
+* [Exception Mappers][URL_CUST_CXMP]
 </details>
 
 
@@ -23,3 +24,4 @@
 [URL_INSTALL_CUST]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Installation-Guide:-Maintain-Basic-Customizing
 
 [URL_CUST_GINF]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-General-Information
+[URL_CUST_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing:-Exception-Mappers
