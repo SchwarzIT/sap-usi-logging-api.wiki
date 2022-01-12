@@ -10,8 +10,8 @@
 
 <details><summary>Customizing</summary>
 
-* [[General Information|Customizing:-General-Information]]
 * [[Exception Mappers|Customizing:-Exception-Mappers]]
+* [[General Information|Customizing:-General-Information]]
 * [[Log Levels|Customizing:-Log-Levels]]
   * [[Product-specific Log Level|Customizing:-Product-specific-Log-Level]]
   * [[User-specific Log Level|Customizing:-User-specific-Log-Level]]
