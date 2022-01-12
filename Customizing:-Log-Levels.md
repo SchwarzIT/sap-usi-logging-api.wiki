@@ -16,8 +16,11 @@ The Log Level controls the behavior of the log-writer at runtime.
 
 # Types of Log Levels
 The logging API knows different types of Log Levels:
-| Log Level Type   | Database Table   | Description                                                                                    |
-| -----------------| ---------------- | ---------------------------------------------------------------------------------------------- |
-| Product-specific | /USI/BAL_LV_LOBJ | Customized by the developer. Defines the bare minimum, that needs to be logged no matter what. |
-| User-specific    | /USI/BAL_LV_USER | Current setting (maintained directly in production).                                           |
-| Effective        | N/A              | Combination of previous Log Levels at runtime. The highest Log Level always "wins".            |
+| Log Level Type   | Database Table                | Description                                                                                    |
+| -----------------| ----------------------------- | ---------------------------------------------------------------------------------------------- |
+| Product-specific | [/USI/BAL_LV_LOBJ][LINK_LVPR] | Customized by the developer. Defines the bare minimum, that needs to be logged no matter what. |
+| User-specific    | [/USI/BAL_LV_USER][LINK_LVUS] | Current setting (maintained directly in production).                                           |
+| Effective        | N/A                           | Combination of previous Log Levels at runtime. The highest Log Level always "wins".            |
+
+[LINK_LVPR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
+[LINK_LVUS]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-User-specific-Log-Level
