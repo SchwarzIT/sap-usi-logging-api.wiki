@@ -5,7 +5,7 @@ Maintained via: SM30
 The developer may define product-specific default setings for the log writer.
 These settings define the bare minimum, that needs to be logged no matter what.
 
-The settings will be transported through the landscape.
+The settings will be transported through the landscape, as it is considered a part of the development itself.
 
 # Structure
 | Fieldname              | Fieldtype | Filter-Priority | Description                               |
