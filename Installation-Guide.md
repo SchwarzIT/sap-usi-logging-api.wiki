@@ -1,13 +1,3 @@
-# Dependencies
-The logging API is using the following components. Make sure, these components are installed in your system before importing the logging API.
-| Used Component            | Required Version | Description                                                 |
-| ------------------------- | ---------------- | ----------------------------------------------------------- |
-| [Authority Check][AC_URL] | 1 or higher      | Class /USI/CL_AUTH is used for authority checks in reports. |
-| [USI Exception][CX_URL]   | 1 or higher      | The exception classes of the logging API are inheriting from /USI/CX_EXCEPTION.<br />The data container interface (/USI/IF_BAL_DATA_CONTAINER) wraps the interface /USI/IF_EXCEPTION_DETAILS. |
-
-[AC_URL]: https://github.com/SchwarzIT/sap-usi-authority-check
-[CX_URL]: https://github.com/SchwarzIT/sap-usi-exception
-
 # Integrate deletion logic
 ## Purpose
 The API can store so-called "data containers" for each logged message. Data containers can store virtually any kind of data, you might need to analyze an issue (e.g. the callstack, internal tables, etc.). Their data will be saved in the database table /USI/BAL_DATA. This data becomes obsolete when a log is deleted, so it must be deleted as well.
