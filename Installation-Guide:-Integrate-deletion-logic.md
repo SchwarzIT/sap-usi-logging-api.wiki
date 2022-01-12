@@ -1,12 +1,11 @@
-# Integrate deletion logic
-## Purpose
+# Purpose
 The API can store so-called "data containers" for each logged message. Data containers can store virtually any kind of data, you might need to analyze an issue (e.g. the callstack, internal tables, etc.). Their data will be saved in the database table /USI/BAL_DATA. This data becomes obsolete when a log is deleted, so it must be deleted as well.
 
 The API comes with a function module, that will get the job done, but you need to integrate this function into the SAP standard deletion logic for application logs.
 
 The custom delete function must be called from the **form DB_DELETE_CALLBACK of function group SBAL_DB**. There are two possible ways to do this.
 
-## Option #1: Enhancement(s)
+# Option #1: Enhancement(s)
 You could create an implicit enhancement at the very beginning of the form and copy and paste the coding into that implicit enhancement. Depending on your release, the system might or might nor ask you, which master program should be enhanced. If it does, you need to create one enhancement for each master program.
 ```ABAP
 *----------------------------------------------------------------------*
@@ -43,21 +42,14 @@ The disadvantage ist, that implicit enhancements are bound to exaclty one master
 
 **CAUTION**: If SAP should ever deliver a new report that includes LSBAL_DBF07, an additional implicit extension would be needed. If you decide to use an implicit enhancement, the include should be checked after each SP update to be on the safe side.
 
-## Option #2: Modification
+# Option #2: Modification
 You can add the same code at the same position using a small modification.
 
 The advantage of this method is, that modifications are bound to the include itself and will therefore become effective in every master program that calls this form routine. This eliminates the risk of missing a master program but comes for the price of a modification.
 
-## Desaster recovery
+# Desaster recovery
 Forgetting to implement one of the two options before using the logging API might result in ridiculous amounts of obsolete data laying around in table /USI/BAL_DATA. As we are talking about binary data, that might as well contain data of internal tables, we might be talking about hundrets of gigabytes of data.
 
 You can get rid of this obsolete data using the **deletion report /USI/BAL_DELETE_ORPHAN_LOG_DAT**. However, this is not the recommended solution, as deleting data containers using the enhancements or the modification is far more efficient.
 
 Using the report is more like a last resort strategy to handle situations, that should never have occured in the first place.
-
-# Schedule periodic jobs
-The following reports have to be executed on a regular basis.
-| Report                        | Priority | Description |
-| ----------------------------- | -------- | ----------- |
-| SBAL_DELETE                   | **HIGH** | SAP standard deletion report for outdated logs. If you do not have a custom implementation in place, you will have to schedule this report on a regular basis.<br /><br />Failing to do so will result in ridiculous amounts of obsolete data piling up in your system. Issues like e.g. full table spaces will occur over time. Chances are very likely, that this job has already been scheduled. |
-| /USI/BAL_DELETE_OUTDATED_CUST | Low      | The report deletes outdated customizing from table /usi/bal_lv_user (User specific log levels).<br /><br />As the customizing entries are created manually during an error analysis, the amount of data should be fairly small.<br /><br />Failing to schedule this report should have no negative impacts on the system. This is more of a convenience report, that will help you to keep your customizing clean and tidy by automatically removing entries, that are no longer needed anyway. |
