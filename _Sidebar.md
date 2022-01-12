@@ -1,11 +1,19 @@
-* [HOME][URL_HOME]
-* Installation Guide
-  * [Dependencies][URL_INSTALL_DPND]
-  * [Integrate deletion logic][URL_INSTALL_DELE]
-  * [Schedule periodic jobs][URL_INSTALL_JOBS]
-  * [Maintain Basic Customizing][URL_INSTALL_CUST]
-* Customizing
-  * [General Information][URL_CUST_GINF]
+[HOME][URL_HOME]
+
+<details><summary>Installation Guide</summary>
+
+* [Dependencies][URL_INSTALL_DPND]
+* [Integrate deletion logic][URL_INSTALL_DELE]
+* [Schedule periodic jobs][URL_INSTALL_JOBS]
+* [Maintain Basic Customizing][URL_INSTALL_CUST]
+</details>
+
+<details><summary>Customizing</summary>
+
+* [General Information][URL_CUST_GINF]
+</details>
+
+
 
 [URL_HOME]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki
 
