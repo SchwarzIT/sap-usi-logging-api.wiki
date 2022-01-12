@@ -14,6 +14,7 @@
 * [[Exception Mappers|Customizing:-Exception-Mappers]]
 * [[Log Levels|Customizing:-Log-Levels]]
   * [[Product-specific Log Level|Customizing:-Product-specific-Log-Level]]
+  * [[User-specific Log Level|Customizing:-User-specific-Log-Level]]
   * [[Relevant Data containers|Customizing:-Relevant-Data-Containers]]
   * [[Retention time|Customizing:-Retention-Time]]
 </details>
