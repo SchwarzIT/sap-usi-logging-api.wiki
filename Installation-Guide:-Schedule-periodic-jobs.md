@@ -1,0 +1,5 @@
+The following reports have to be executed on a regular basis.
+| Report                        | Priority | Description |
+| ----------------------------- | -------- | ----------- |
+| SBAL_DELETE                   | **HIGH** | SAP standard deletion report for outdated logs. If you do not have a custom implementation in place, you will have to schedule this report on a regular basis.<br /><br />Failing to do so will result in ridiculous amounts of obsolete data piling up in your system. Issues like e.g. full table spaces will occur over time. Chances are very likely, that this job has already been scheduled. |
+| /USI/BAL_DELETE_OUTDATED_CUST | Low      | The report deletes outdated customizing from table /usi/bal_lv_user (User specific log levels).<br /><br />As the customizing entries are created manually during an error analysis, the amount of data should be fairly small.<br /><br />Failing to schedule this report should have no negative impacts on the system. This is more of a convenience report, that will help you to keep your customizing clean and tidy by automatically removing entries, that are no longer needed anyway. |
