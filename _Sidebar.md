@@ -15,7 +15,7 @@
 * [Log Levels][URL_CUST_LOGL]
   * [Product-specific Log Level][URL_CUST_LVPR]
   * [Relevant Data containers][URL_CUST_DCON]
-  * [Retention times for logs][URL_CUST_RTTM]
+  * [Retention time][URL_CUST_RTTM]
 </details>
 
 
