@@ -23,6 +23,7 @@
 [BEST_PRAC_USEC]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Log-based-on-use-cases
 [BEST_PRAC_MESS]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Avoid-messages-in-business-logic
 [BEST_PRAC_LWYR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Log-exceptions-where-you-raise-them
+[BEST_PRAC_OTBD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Only-log-temporary-errors-by-default
 
 [GET_STARTED_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Getting-started
 
@@ -70,6 +71,7 @@
 * [Best Practices][BEST_PRAC_MAIN]
   * [Leave private components alone][BEST_PRAC_PRIV]
   * [Log based on use cases][BEST_PRAC_USEC]
+  * [Only log temporary errors by default][BEST_PRAC_OTBD]
   * [Avoid messages in business logic][BEST_PRAC_MESS]
   * [Log exceptions where you raise them][BEST_PRAC_LWYR]
 * [Getting started][GET_STARTED_MAIN]
