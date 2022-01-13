@@ -21,6 +21,7 @@
 [BEST_PRAC_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices
 [BEST_PRAC_PRIV]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Leave-private-components-alone
 [BEST_PRAC_MESS]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Avoid-messages-in-business-logic
+[BEST_PRAC_LWYR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Log-exceptions-where-you-raise-them
 
 <!-- Navigation structure -->
 [HOME][HOME]
@@ -56,4 +57,5 @@
 * [Best Practices][BEST_PRAC_MAIN]
   * [Leave private components alone][BEST_PRAC_PRIV]
   * [Avoid messages in business logic][BEST_PRAC_MESS]
+  * [Log exceptions where you raise them][BEST_PRAC_LWYR]
 </details>
