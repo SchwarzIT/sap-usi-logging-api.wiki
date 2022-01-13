@@ -20,7 +20,7 @@ In order to keep the subordinate pages short and crisp, the unified documentatio
 | `Key`     | Yes           | Initial values are **NOT** considered "generic". They must match the runtime values.        |
 | `Data`    | No            | Data fields contain the actuall settings.                                                   |
 
-If multiple fields of type `Filter` exist, the field Filter-Priority becomes important. If multiple matching customizing entries exist, the Filter-Priority decides, which entry "wins". The field with lowest number has the highest priority.
+If multiple fields of type `Filter` exist, the field Filter-Priority becomes important. If multiple matching customizing entries exist, the Filter-Priority decides, which entry "wins". The entry with lowest number has the highest priority.
 
 # Example
 The example explains how the filter logic works in detail.
