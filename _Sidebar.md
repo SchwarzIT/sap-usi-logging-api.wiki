@@ -71,5 +71,5 @@
   * [Log cannot be found][TRBL_SHTG_NFND]
   * [Enter Debug Mode][TRBL_SHTG_DEBU]
 * [Enhancements][ENHO_MAIN]
-  * [[Exception Mappers][ENHO_CXMP]
+  * [Exception Mappers][ENHO_CXMP]
 </details>
