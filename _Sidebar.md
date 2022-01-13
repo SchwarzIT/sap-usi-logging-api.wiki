@@ -26,6 +26,7 @@
 
 [TRBL_SHTG_MAIN]: Troubleshooting
 [TRBL_SHTG_NFND]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Troubleshooting:-Log-cannot-be-found
+[TRBL_SHTG_DEBU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Troubleshooting:-Enter-Debug-Mode
 
 <!-- Navigation structure -->
 [HOME][HOME]
@@ -65,4 +66,5 @@
   * [Log exceptions where you raise them][BEST_PRAC_LWYR]
 * [Troubleshooting][TRBL_SHTG_MAIN]
   * [Log cannot be found][TRBL_SHTG_NFND]
+  * [Enter Debug Mode][TRBL_SHTG_DEBU]
 </details>
