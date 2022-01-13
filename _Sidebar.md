@@ -24,6 +24,8 @@
 [BEST_PRAC_MESS]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Avoid-messages-in-business-logic
 [BEST_PRAC_LWYR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Log-exceptions-where-you-raise-them
 
+[GET_STARTED_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Getting-started
+
 [TRBL_SHTG_MAIN]: Troubleshooting
 [TRBL_SHTG_NFND]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Troubleshooting:-Log-cannot-be-found
 [TRBL_SHTG_DEBU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Troubleshooting:-Enter-Debug-Mode
@@ -70,7 +72,7 @@
   * [Log based on use cases][BEST_PRAC_USEC]
   * [Avoid messages in business logic][BEST_PRAC_MESS]
   * [Log exceptions where you raise them][BEST_PRAC_LWYR]
-* Getting started
+* [Getting started][GET_STARTED_MAIN]
 * [Troubleshooting][TRBL_SHTG_MAIN]
   * [Log cannot be found][TRBL_SHTG_NFND]
   * [Enter Debug Mode][TRBL_SHTG_DEBU]
