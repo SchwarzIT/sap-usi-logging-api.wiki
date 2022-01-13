@@ -26,6 +26,7 @@
 [BEST_PRAC_OTBD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Only-log-temporary-errors-by-default
 
 [GET_STARTED_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Getting-started
+[GET_STARTED_CUST]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Project-specific-customizing
 
 [TRBL_SHTG_MAIN]: Troubleshooting
 [TRBL_SHTG_NFND]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Troubleshooting:-Log-cannot-be-found
@@ -75,6 +76,7 @@
   * [Avoid messages in business logic][BEST_PRAC_MESS]
   * [Log exceptions where you raise them][BEST_PRAC_LWYR]
 * [Getting started][GET_STARTED_MAIN]
+  * [Project specific customizing][GET_STARTED_CUST]
 * [Troubleshooting][TRBL_SHTG_MAIN]
   * [Log cannot be found][TRBL_SHTG_NFND]
   * [Enter Debug Mode][TRBL_SHTG_DEBU]
