@@ -17,7 +17,7 @@ In order to keep the subordinate pages short and crisp, the unified documentatio
 | Fieldtype | Is key field? | Description                                                                                 |
 | --------- | ------------- | ------------------------------------------------------------------------------------------- |
 | `Filter`  | Yes           | Initial values are considered "generic", meaning that they will match any value at runtime. |
-| `Key`     | Yes           | Initial values are **NOT** considered to be generic.                                        |
+| `Key`     | Yes           | Initial values are **NOT** considered "generic". They must match the runtime values.        |
 | `Data`    | No            | Data fields contain the actuall settings.                                                   |
 
 If multiple fields of type `Filter` exist, the field Filter-Priority becomes important. If multiple matching customizing entries exist, the Filter-Priority decides, which entry "wins". The field with lowest number has the highest priority.
