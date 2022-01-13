@@ -17,7 +17,7 @@
 <!-- Navigation structure -->
 [HOME][HOME]
 
-<details><summary>Installation Guide</summary>
+<details><summary>[[Installation Guide|Installation-Guide]]</summary>
 
 * [Dependencies][INST_DEPE]
 * [Integrate deletion logic][INST_DELE]
