@@ -16,6 +16,7 @@
 
 [CONCEPT_ONELOG]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-One-Log
 [CONCEPT_EXCEPT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-Exceptions
+[CONCEPT_ASSERT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-Assertions
 
 <!-- Navigation structure -->
 [HOME][HOME]
@@ -43,4 +44,5 @@
 
 * [One Log][CONCEPT_ONELOG]
 * [Exceptions][CONCEPT_EXCEPT]
+* [Assertions][CONCEPT_ASSERT]
 </details>
