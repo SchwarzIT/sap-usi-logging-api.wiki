@@ -1,5 +1,6 @@
 <!-- Links used on this page (Declaration) -->
 [LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
+[STRU_DOCU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-General-Information
 
 # Gereral Information
 Table name:     /USI/BAL_LV_USER<br />
@@ -10,6 +11,10 @@ If the [product-specific logger settings][LGLV_PROD] are not producing a log, th
 You can change these settings directly in the productive system.
 
 # Structure
+The structure of all customizing tables has been documented in a unified format. 
+
+The [General Information page][STRU_DOCU] explains how this documentation is to be read.
+
 | Fieldname  | Fieldtype | Filter-Priority | Description                                                                                        |
 | ---------- | --------- | --------------- | -------------------------------------------------------------------------------------------------- |
 | MANDT      | `Key`     |                 | Client                                                                                             |
