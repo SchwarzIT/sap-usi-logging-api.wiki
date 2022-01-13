@@ -14,11 +14,11 @@ In order to keep the subordinate pages short and crisp, the unified documentatio
 | Description     | Describing text for the column                     |
 
 # Possible Fieldtypes
-| Fieldtype | Is key field? | Description                                                                                          |
-| --------- | ------------- | ---------------------------------------------------------------------------------------------------- |
-| `Filter`  | Yes           | Initial values are considered to be generic and will match any given value at runtime.               |
-| `Key`     | Yes           | Initial values are **NOT** considered generic. Whatever is passed at runtime must match **EXACTLY**. |
-| `Data`    | No            | Data fields contain the actuall settings.                                                            |
+| Fieldtype | Is key field? | Description                                                                            |
+| --------- | ------------- | -------------------------------------------------------------------------------------- |
+| `Filter`  | Yes           | Initial values are considered to be generic and will match any given value at runtime. |
+| `Key`     | Yes           | Initial values are **NOT** considered to be generic.                                   |
+| `Data`    | No            | Data fields contain the actuall settings.                                              |
 
 If multiple fields of type `Filter` exist, the field Filter-Priority becomes important. If multiple matching customizing entries exist, the Filter-Priority decides, which entry "wins". The field with lowest number has the highest priority.
 
