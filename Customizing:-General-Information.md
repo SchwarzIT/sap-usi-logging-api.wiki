@@ -23,7 +23,11 @@ In order to keep the subordinate pages short and crisp, the unified documentatio
 If multiple fields of type `Filter` exist, the field Filter-Priority becomes important. If multiple matching customizing entries exist, the Filter-Priority decides, which entry "wins". The field with lowest number has the highest priority.
 
 # Example
+The example explains how the filter logic works in detail.
+
 ## Table structure
+Imagine that the structure description of our table looks like this:
+
 | Fieldname | Fieldtype | Filter-Priority | Description       |
 | --------- | --------- | --------------- | ----------------- |
 | KEY_1     | `Key`     |                 | Example key #1    |
@@ -34,6 +38,8 @@ If multiple fields of type `Filter` exist, the field Filter-Priority becomes imp
 **NOTE:** Field FILTER_2 has the highest priority in this example!
 
 ## Table content
+If you look at the table e.g. in SE16, it contains the following data:
+
 | KEY_1 | FILTER_1 | FILTER_2 | SETTING |
 | ----- | -------- | -------- | ------- |
 | 42    | HELLO    | FOO      | 1       |
@@ -50,6 +56,8 @@ The initial `Filter`-fields will match any given value at runtime, which could l
 As we need **EXACTLY ONE** customizing entry, such collisions will be resolved using the Filter-Priority to find the most specific entry.
 
 ## Example Inputs
+The following table shows which input values would produce which results.
+
 | Input for KEY_1 | Input for FILTER_1 | Input for FILTER_2 | Potential Matches | Result | Comment                                                   |
 | --------------- | ------------------ | ------------------ | ----------------- | ------ | --------------------------------------------------------- |
 | 42              | HELLO              | FOO                | 1, 3, 5           | 1      | A perfect match always "wins".                            |
