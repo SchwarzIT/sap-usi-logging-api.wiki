@@ -51,8 +51,8 @@ Currently two text containers are shipped with the API:
   * Text will be read when displaying data in SLG1
   * Implements a fallback strategy for missing translations and will display the text in the most reasonable language (As per system customizing)
 
-The following example shows, how to integrate translatable text containers into a data container.
 ```ABAP
+" Example: how to integrate translatable text containers into a data container
 CLASS zcl_bal_dc_my_container DEFINITION PUBLIC FINAL CREATE PUBLIC.
   PUBLIC SECTION.
     INTERFACES: [...]
@@ -89,10 +89,10 @@ ENDCLASS.
 ### SERIALIZE
 Converts the internal data of the instance into an XML-String.
 
-HINT: Use transformation ID to convert data to XML
+**HINT**: Use transformation ID to convert data to XML
 
-Example without text container
 ```ABAP
+" Example without text container
 METHOD /usi/if_bal_data_container~serialize.
   CALL TRANSFORMATION id
     SOURCE container_data = container_data
@@ -100,8 +100,8 @@ METHOD /usi/if_bal_data_container~serialize.
 ENDMETHOD.
 ```
 
-Example with text container
 ```ABAP
+" Example with text container
 METHOD /usi/if_bal_data_container~serialize.
   DATA: container_title_classname  TYPE /usi/bal_text_cont_classname,
         serialized_container_title TYPE /usi/bal_xml_string.
@@ -123,10 +123,10 @@ ENDMETHOD.
 ### DESERIALIZE
 Recreates an instance from an XML-String
 
-HINT: Use transformation ID to convert XML to internal format.
+**HINT**: Use transformation ID to convert XML to internal format.
 
-Example without text container
 ```ABAP
+" Example without text container
 METHOD /usi/if_bal_data_container~deserialize.
   DATA: container_data       TYPE string,
         transformation_error TYPE REF TO cx_transformation_error.
@@ -152,8 +152,8 @@ METHOD /usi/if_bal_data_container~deserialize.
 ENDMETHOD.
 ```
 
-Example with text container
 ```ABAP
+" Example with text container
 METHOD /usi/if_bal_data_container~deserialize.
   DATA: container_data             TYPE string,
         container_title            TYPE REF TO /usi/if_bal_text_container_c40,
