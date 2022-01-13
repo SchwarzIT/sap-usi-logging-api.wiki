@@ -24,6 +24,9 @@
 [BEST_PRAC_MESS]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Avoid-messages-in-business-logic
 [BEST_PRAC_LWYR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Log-exceptions-where-you-raise-them
 
+[TRBL_SHTG_MAIN]: Troubleshooting
+
+
 <!-- Navigation structure -->
 [HOME][HOME]
 
@@ -60,4 +63,5 @@
   * [Log based on use cases][BEST_PRAC_USEC]
   * [Avoid messages in business logic][BEST_PRAC_MESS]
   * [Log exceptions where you raise them][BEST_PRAC_LWYR]
+* [Troubleshooting][TRBL_SHTG_MAIN]
 </details>
