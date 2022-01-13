@@ -15,9 +15,7 @@ The logging API uses [log levels][CUST_LGLV_MAIN] to control the detail level of
 
 For each log message, a so-called problem class must be provided. The problem class indicates the severity of the message. A message passed to the log writer will only be logged if the severity of the message is high enough.
 
-In order to log only temporary errors by default, at least one problem class must be reserved exclusively for temporary errors. Since the default problem class assumed by the log writer methods is ' ' (Other), the priority of the reserved problem class has to be higher than that. The remaining options are:
-* '1' (Very important)
-* '2' (Important)
+In order to log only temporary errors by default, at least one problem class must be reserved exclusively for temporary errors. Since the default problem class assumed by the log writer methods is ' ' (Other), the priority of the reserved problem class has to be higher than that.
 
 The recommendation is to reserve problem class '1' (very important) for temporary errors.
 
