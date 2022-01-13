@@ -15,6 +15,7 @@
 [CUST_LGLV_RTIM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Retention-Time
 
 [CONCEPT_ONELOG]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-One-Log
+[CONCEPT_EXCEPT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-Exceptions
 
 <!-- Navigation structure -->
 [HOME][HOME]
@@ -41,4 +42,5 @@
 <details><summary>[[Central Concepts|Central-Concepts]]</summary>
 
 * [One Log][CONCEPT_ONELOG]
+* [Exceptions][CONCEPT_EXCEPT]
 </details>
