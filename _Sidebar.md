@@ -30,6 +30,7 @@
 
 [ENHO_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements
 [ENHO_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements:-Exception-Mappers
+[ENHO_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements:-Data-Containers
 
 <!-- Navigation structure -->
 [HOME][HOME]
@@ -71,5 +72,6 @@
   * [Log cannot be found][TRBL_SHTG_NFND]
   * [Enter Debug Mode][TRBL_SHTG_DEBU]
 * [Enhancements][ENHO_MAIN]
+  * [Data Containers][ENHO_DCON]
   * [Exception Mappers][ENHO_CXMP]
 </details>
