@@ -18,6 +18,9 @@
 [CONCEPT_EXCEPT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-Exceptions
 [CONCEPT_ASSERT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-Assertions
 
+[BEST_PRAC_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices
+
+
 <!-- Navigation structure -->
 [HOME][HOME]
 
@@ -49,4 +52,5 @@
 
 <details><summary>[[Functional Documentation|Functional-Documentation]]</summary>
 
+* [Best Practices][BEST_PRAC_MAIN]
 </details>
