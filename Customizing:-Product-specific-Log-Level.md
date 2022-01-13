@@ -10,7 +10,7 @@ These settings define the bare minimum, that needs to be logged no matter what.
 
 The settings will be transported through the landscape, as it is considered a part of the development itself.
 
-**CAUTION:** The product-specific Log Level can only be increased by other settings. Setting it too high might result in a productive system being flooded with useless log messages. Please be considerate and only log non-reproducable errors by default (e.g. RFC-Errors).
+**CAUTION:** The product-specific Log Level can only be increased by other settings. Setting it too high might result in a productive system being flooded with useless log messages. Please be considerate and only log non-reproducible errors by default (e.g. RFC-Errors).
 
 # Structure
 The structure of all customizing tables has been documented in a unified format. 
