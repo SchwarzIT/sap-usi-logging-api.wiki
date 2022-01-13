@@ -9,7 +9,7 @@ In order to keep the subordinate pages short and crisp, the unified documentatio
 | Column          | Description                                        |
 | --------------- | -------------------------------------------------- |
 | Fieldname       | The technical fieldname                            |
-| Fieldtype       | Possible values: `Key`, `Filter`, `Data`           |
+| Fieldtype       | Possible values: `Filter`, `Key`, `Data`           |
 | Filter-Priority | Only filled, if Fieldtype is `Filter`.             |
 | Description     | Describing text for the column                     |
 
