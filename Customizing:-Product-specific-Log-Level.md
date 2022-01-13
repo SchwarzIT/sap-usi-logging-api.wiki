@@ -45,3 +45,5 @@ Neither of these options is exactly ideal.
 The auto-save can be used to find a compromise between these two extremes.
 Whenever the internal buffer contains the specified number of messages, the log will be saved automatically.
 It allows the developer to define a reasonable package-size for incremental saves.
+
+A single log message occupies about 1 KB of RAM. In addition, the data of any additional data containers must be kept in memory. Unfortunately, their size is hardly predictable. In the vast majority of cases, package sizes between 1000 and 10000 should work fine.
