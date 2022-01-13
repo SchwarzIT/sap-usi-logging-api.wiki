@@ -43,10 +43,10 @@ Has to return the describing short text of a container, that will be displayed i
 If you need dynamic texts, it is highly recommended to use a translatable text container for that purpose. This will ensure, that you will see these labels in a language that you understand when displaying the log.
 
 Currently two text containers are shipped with the API:
-* /usi/cl_bal_tc_literal_c40
+* **/USI/CL_BAL_TC_LITERAL_C40**
   * Text will be stored 'as is' on the database
   * Consider using english texts when using this container
-* /usi/cl_bal_tc_report_text_c40
+* **/USI/CL_BAL_TC_REPORT_TEXT_C40**
   * Dynamic reference to a text symbol
   * Text will be read when displaying data in SLG1
   * Implements a fallback strategy for missing translations and will display the text in the most reasonable language (As per system customizing)
