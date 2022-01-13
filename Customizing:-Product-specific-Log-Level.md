@@ -1,3 +1,6 @@
+<!-- Links used on this page (Declaration) -->
+[STRU_DOCU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-General-Information
+
 # Gereral Information
 Table name:     /USI/BAL_LV_LOBJ<br />
 Maintained via: SM30
@@ -10,6 +13,10 @@ The settings will be transported through the landscape, as it is considered a pa
 **CAUTION:** The product-specific Log Level can only be increased by other settings. Setting it too high might result in a productive system being flooded with useless log messages. Please be considerate and only log non-reproducable errors by default (e.g. RFC-Errors).
 
 # Structure
+The structure of all customizing tables has been documented in a unified format. 
+
+The [General Information page][STRU_DOCU] explains how this documentation is to be read.
+
 | Fieldname              | Fieldtype | Filter-Priority | Description                               |
 | ---------------------- | --------- | --------------- | ----------------------------------------- |
 | LOG_OBJECT             | `Filter`  | 1               | Log object                                |
@@ -38,4 +45,3 @@ Neither of these options is exactly ideal.
 The auto-save can be used to find a compromise between these two extremes.
 Whenever the internal buffer contains the specified number of messages, the log will be saved automatically.
 It allows the developer to define a reasonable package-size for incremental saves.
-
