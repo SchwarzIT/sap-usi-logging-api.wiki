@@ -1,20 +1,37 @@
-[[HOME|Home]]
+<!-- Links used on this page (Declaration) -->
+[HOME]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki
+
+[INST_DEPE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Installation-Guide%3A-Dependencies
+[INST_DELE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Installation-Guide%3A-Integrate-deletion-logic
+[INST_JOBS]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Installation-Guide%3A-Schedule-periodic-jobs
+[INST_CUST]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Installation-Guide%3A-Maintain-Basic-Customizing
+
+[CUST_GENE_INFO]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-General-Information
+[CUST_CX_MAPPER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Exception-Mappers
+[CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Log-Levels
+[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
+[CUST_LGLV_USER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-User-specific-Log-Level
+[CUST_LGLV_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Relevant-Data-Containers
+[CUST_LGLV_RTIM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Retention-Time
+
+<!-- Navigation structure -->
+[HOME][HOME]
 
 <details><summary>Installation Guide</summary>
 
-* [[Dependencies|Installation-Guide:-Dependencies]]
-* [[Integrate deletion logic|Installation-Guide:-Integrate-deletion-logic]]
-* [[Schedule periodic jobs|Installation-Guide:-Schedule-periodic-jobs]]
-* [[Maintain Basic Customizing|Installation-Guide:-Maintain-Basic-Customizing]]
+* [Dependencies][INST_DEPE]
+* [Integrate deletion logic][INST_DELE]
+* [Schedule periodic jobs][INST_JOBS]
+* [Maintain Basic Customizing][INST_CUST]
 </details>
 
 <details><summary>Customizing</summary>
 
-* [[Exception Mappers|Customizing:-Exception-Mappers]]
-* [[General Information|Customizing:-General-Information]]
-* [[Log Levels|Customizing:-Log-Levels]]
-  * [[Product-specific Log Level|Customizing:-Product-specific-Log-Level]]
-  * [[User-specific Log Level|Customizing:-User-specific-Log-Level]]
-  * [[Relevant Data containers|Customizing:-Relevant-Data-Containers]]
-  * [[Retention time|Customizing:-Retention-Time]]
+* [General Information][CUST_GENE_INFO]
+* [Exception Mappers][CUST_CX_MAPPER]
+* [Log Levels][CUST_LGLV_MAIN]
+  * [Product-specific Log Level][CUST_LGLV_PROD]
+  * [User-specific Log Level][CUST_LGLV_USER]
+  * [Relevant Data containers][CUST_LGLV_DCON]
+  * [Retention time][CUST_LGLV_RTIM]
 </details>
