@@ -14,6 +14,8 @@
 [CUST_LGLV_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Relevant-Data-Containers
 [CUST_LGLV_RTIM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Retention-Time
 
+[CONCEPT_ONELOG]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-One-Log
+
 <!-- Navigation structure -->
 [HOME][HOME]
 
@@ -38,4 +40,5 @@
 
 <details><summary>[[Central Concepts|Central-Concepts]]</summary>
 
+* [One Log][CONCEPT_ONELOG]
 </details>
