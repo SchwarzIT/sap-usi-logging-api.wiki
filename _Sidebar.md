@@ -47,6 +47,6 @@
 * [Assertions][CONCEPT_ASSERT]
 </details>
 
-<details><summary>Functional Documentation</summary>
+<details><summary>[[Functional Documentation|Functional-Documentation]]</summary>
 
 </details>
