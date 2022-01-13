@@ -1,11 +1,11 @@
-<!-- Links -->
-[CUST_LOG_LEVEL_PRODUCT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
+<!-- Links used on this page (Declaration) -->
+[LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
 
 # Gereral Information
 Table name:     /USI/BAL_LV_USER<br />
 Maintained via: SM30
 
-If the [product-specific logger settings][CUST_LOG_LEVEL_PRODUCT] are not producing a log, that is verbose enough to analyze an issue, they can be overwritten as a current setting.
+If the [product-specific logger settings][LGLV_PROD] are not producing a log, that is verbose enough to analyze an issue, they can be overwritten as a current setting.
 
 You can change these settings directly in the productive system.
 
@@ -18,14 +18,14 @@ You can change these settings directly in the productive system.
 | LOG_OBJECT | `Filter`  | 1               | Log object                                                                                         |
 | SUB_OBJECT | `Filter`  | 2               | Sub object                                                                                         |
 | LOG_LEVEL  | `Data`    |                 | Assigned Log-Level                                                                                 |
-| AUTO_SAVE  | `Data`    |                 | ABAP_TRUE: Overwrite [/USI/BAL_LV_LOBJ][CUST_LOG_LEVEL_PRODUCT]-AUTO_SAVE_PACKAGE_SIZE with 1      |
+| AUTO_SAVE  | `Data`    |                 | ABAP_TRUE: Overwrite [/USI/BAL_LV_LOBJ][LGLV_PROD]-AUTO_SAVE_PACKAGE_SIZE with 1      |
 
 # Defaults
 If no suitable customizing can be found, the following default values will be applied.
 | Fieldname | Default                                                                             |
 | --------- | ----------------------------------------------------------------------------------- |
 | LOG_LEVEL | 0 (Log completely deactivated)                                                      |
-| AUTO_SAVE | ABAP_FALSE (Keep [/USI/BAL_LV_LOBJ][CUST_LOG_LEVEL_PRODUCT]-AUTO_SAVE_PACKAGE_SIZE) |
+| AUTO_SAVE | ABAP_FALSE (Keep [/USI/BAL_LV_LOBJ][LGLV_PROD]-AUTO_SAVE_PACKAGE_SIZE) |
 
 # Auto-Save
 Setting the auto-save flag saves all messages directly.
