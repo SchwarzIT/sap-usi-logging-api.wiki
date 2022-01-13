@@ -25,7 +25,7 @@
 [BEST_PRAC_LWYR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Log-exceptions-where-you-raise-them
 
 [TRBL_SHTG_MAIN]: Troubleshooting
-
+[TRBL_SHTG_NFND]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Troubleshooting:-Log-cannot-be-found
 
 <!-- Navigation structure -->
 [HOME][HOME]
@@ -64,4 +64,5 @@
   * [Avoid messages in business logic][BEST_PRAC_MESS]
   * [Log exceptions where you raise them][BEST_PRAC_LWYR]
 * [Troubleshooting][TRBL_SHTG_MAIN]
+  * [Log cannot be found][TRBL_SHTG_NFND]
 </details>
