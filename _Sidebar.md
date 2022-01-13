@@ -32,6 +32,7 @@
 [GET_STARTED_GLGR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Get-existing-logger
 [GET_STARTED_CLAI]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Claim-ownership
 [GET_STARTED_ADDM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Add-messages
+[GET_STARTED_SAVE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Save-the-log
 
 [TRBL_SHTG_MAIN]: Troubleshooting
 [TRBL_SHTG_NFND]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Troubleshooting:-Log-cannot-be-found
@@ -87,6 +88,7 @@
   * [Get existing logger][GET_STARTED_GLGR]
   * [Claim ownership][GET_STARTED_CLAI]
   * [Add messages][GET_STARTED_ADDM]
+  * [Save the log][GET_STARTED_SAVE]
 * [Troubleshooting][TRBL_SHTG_MAIN]
   * [Log cannot be found][TRBL_SHTG_NFND]
   * [Enter Debug Mode][TRBL_SHTG_DEBU]
