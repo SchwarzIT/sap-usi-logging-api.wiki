@@ -1,3 +1,6 @@
+<!-- Links used on this page (Declaration) -->
+[STRU_DOCU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-General-Information
+
 # Gereral Information
 Table name:     /USI/BAL_LV_RTIM<br />
 Maintained via: SM30
@@ -7,6 +10,10 @@ The SAP Standard deletion report SLG2 will delete Logs, as soon, as they are exp
 You can maintain the retention periods for your logs in table /USI/BAL_LV_RTIM.
 
 # Structure
+The structure of all customizing tables has been documented in a unified format. 
+
+The [General Information page][STRU_DOCU] explains how this documentation is to be read.
+
 | Fieldname       | Fieldtype | Filter-Priority | Description                                                                                  |
 | --------------- | --------- | --------------- | -------------------------------------------------------------------------------------------- |
 | LOG_LEVEL       | `Key`     |                 | Log-Level                                                                                    |
