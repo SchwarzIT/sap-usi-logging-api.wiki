@@ -29,7 +29,7 @@
 [TRBL_SHTG_DEBU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Troubleshooting:-Enter-Debug-Mode
 
 [ENHO_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements
-[ENHO_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements:-Exception-mappers
+[ENHO_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements:-Exception-Mappers
 
 <!-- Navigation structure -->
 [HOME][HOME]
