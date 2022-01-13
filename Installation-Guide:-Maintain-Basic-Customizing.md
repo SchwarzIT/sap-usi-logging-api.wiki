@@ -1,3 +1,9 @@
+<!-- Links used on this page (Declaration) -->
+[EMAP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Exception-Mappers
+[LOBJ]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
+[DATA]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Relevant-Data-Containers
+[RTIM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Retention-Time
+
 # Purpose
 This document contains the default customizing, that should be maintained once after installing the API.<br />
 All tables are maintained via transaction **SM30**.
@@ -15,6 +21,7 @@ Please refer to the customizing documentation, for more information on the menti
 | /USI/BAL         | WRONG_API_CALLS | 0         | 0                      |
 | /USI/BAL_DEMO_01 |                 | 0         | 0                      |
 | /USI/BAL_DEMO_02 |                 | 0         | 0                      |
+|                  |                 | 0         | 0                      |
 
 # [/USI/BAL_LV_DATA][DATA]
 | CLASSNAME                      | LOG_OBJECT | SUB_OBJECT | MIN_LOG_LEVEL |
@@ -35,9 +42,3 @@ Please refer to the customizing documentation, for more information on the menti
 | 4         |            |            | 14             |                 |
 | 5         |            |            | 14             |                 |
 | 6         |            |            | 7              |                 |
-
-
-[EMAP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Exception-Mappers
-[LOBJ]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
-[DATA]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Relevant-Data-Containers
-[RTIM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Retention-Time
