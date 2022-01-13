@@ -1,0 +1,1 @@
+The target audience of the following pages are developers, that want to use this API in their own developments.
