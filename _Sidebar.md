@@ -25,7 +25,7 @@
 * [Maintain Basic Customizing][INST_CUST]
 </details>
 
-<details><summary>Customizing</summary>
+<details><summary>[[Customizing|Customizing]]</summary>
 
 * [General Information][CUST_GENE_INFO]
 * [Exception Mappers][CUST_CX_MAPPER]
