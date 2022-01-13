@@ -46,3 +46,7 @@
 * [Exceptions][CONCEPT_EXCEPT]
 * [Assertions][CONCEPT_ASSERT]
 </details>
+
+<details><summary>Functional Documentation</summary>
+
+</details>
