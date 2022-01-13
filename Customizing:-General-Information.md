@@ -1,5 +1,5 @@
 # Purpose
-Most tables of the API support initial values for at least some of their fields. For such fields, initial values will match any given value, which allows the creation of [partly] generic customizing entries.<br />
+Most tables of the API support initial values for at least some of their fields. For such fields, initial values will match any given value, which allows the creation of [partly] "generic" customizing entries.<br />
 
 At runtime the customizing will be filtered and the most specific entry will become effective.
 
