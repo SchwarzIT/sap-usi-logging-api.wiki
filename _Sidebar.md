@@ -19,7 +19,7 @@
 [CONCEPT_ASSERT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-Assertions
 
 [BEST_PRAC_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices
-
+[BEST_PRAC_PRIV]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Do-not-use-internals
 
 <!-- Navigation structure -->
 [HOME][HOME]
@@ -53,4 +53,5 @@
 <details><summary>[[Functional Documentation|Functional-Documentation]]</summary>
 
 * [Best Practices][BEST_PRAC_MAIN]
+  * [Do not use internals][BEST_PRAC_PRIV]
 </details>
