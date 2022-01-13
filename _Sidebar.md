@@ -53,6 +53,5 @@
 <details><summary>[[Functional Documentation|Functional-Documentation]]</summary>
 
 * [Best Practices][BEST_PRAC_MAIN]
-  * [Do not use internals][BEST_PRAC_PRIV]
   * [Leave private components alone][BEST_PRAC_PRIV]
 </details>
