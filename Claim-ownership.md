@@ -1,8 +1,8 @@
 <!-- Links used on this page (Declaration) -->
 [CONCEPT_ONELOG]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-One-Log
+[CONCEPT_OWNRSP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Loggers-have-owners
 
-
-To claim the ownership for a logger instance you can simply call the following method.
+To claim the [ownership][CONCEPT_OWNRSP] for a logger instance you can simply call the following method.
 
 ```ABAP
 DATA(token) = logger->claim_ownership( ).
