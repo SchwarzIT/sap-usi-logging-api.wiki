@@ -1,8 +1,14 @@
 <!-- Links used on this page (Declaration) -->
-[CUST_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Relevant-Data-Containers
+[CUST_ROOT]:      https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing
+[CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-Levels
+[CUST_LGLV_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Relevant-Data-Containers
 
 <!-- Images used on this page (Declaration) -->
 [DATA_CONT]: https://github.com/SchwarzIT/sap-usi-logging-api/blob/media/SLG1_Message_Details_Data_Containers.png "SLG1: Popup with Data Containers"
+
+
+
+
 
 Data containers can be used to attach virtually any kind of data to a log message. The data will accessible in SLG1 while displaying a log.
 
@@ -215,6 +221,4 @@ Renders the internal data of the data container.
 The API will provide an instance of class CL_GUI_CONTAINER that has to be used as the parent for all controls used to display the data.
 
 # Integration
-Data containers are assigned to log levels and will only be saved, if the current log level meets the required minimum.
-
-The required log levels are mainained in the [customizing][CUST_DCON].
+Data containers are assigned to log levels and will only be saved, if the current log level meets the required minimum (see: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Relevant Data Containers][CUST_LGLV_DCON]).
