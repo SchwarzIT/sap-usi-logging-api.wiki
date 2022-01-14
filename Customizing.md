@@ -1,6 +1,5 @@
 <!-- Links used on this page (Declaration) -->
-[CUST_LGLV_USER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/User-specific-Log-Level
-
+[CUST_LGLV_USER]: ../User-specific-Log-Level
 
 
 The target audience of the following pages are mainly developers who configure the log writer for their products.
