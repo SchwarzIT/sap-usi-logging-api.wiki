@@ -1,7 +1,9 @@
 <!-- Links used on this page (Declaration) -->
-[CONCEPT_ROOT]:   https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts
-[CONCEPT_ONELOG]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/One-Log
-[CONCEPT_OWNRSP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Loggers-have-owners
+[CONCEPT_ROOT]:   ./Central-Concepts
+[CONCEPT_ONELOG]: ./One-Log
+[CONCEPT_OWNRSP]: ./Loggers-have-owners
+
+
 
 
 The rule of thumb is: If you open a log, you must destroy it, once you are done with it.
