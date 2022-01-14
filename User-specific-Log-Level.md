@@ -2,7 +2,6 @@
 [LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
 [STRU_DOCU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-General-Information
 
-# Gereral Information
 Table name:     /USI/BAL_LV_USER<br />
 Maintained via: SM30
 
