@@ -1,7 +1,8 @@
 <!-- Links used on this page (Declaration) -->
-[CUST_ROOT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing
-[CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-Levels
-[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Product-specific-Log-Level
+[CUST_ROOT]:      ./Customizing
+[CUST_LGLV_MAIN]: ./Log-Levels
+[CUST_LGLV_PROD]: ./Product-specific-Log-Level
+
 
 
 Some errors occur permanently, others are temporary.
