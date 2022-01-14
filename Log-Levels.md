@@ -19,8 +19,8 @@ They are a custom construct, that strongly correlates with the "Problem Classes"
 
 # Types of Log Levels
 The logging API knows different types of Log Levels:
-| Log Level Type   | Database Table                | Description                                                                                        |
-| -----------------| ----------------------------- | -------------------------------------------------------------------------------------------------- |
+| Log Level Type   | Database Table                     | Description                                                                                   |
+| -----------------| ---- ----------------------------- | --------------------------------------------------------------------------------------------- |
 | Product-specific | [/USI/BAL_LV_LOBJ][CUST_LGLV_PROD] | Customized by the developer. Defines the bare minimum that needs to be logged no matter what. |
 | User-specific    | [/USI/BAL_LV_USER][CUST_LGLV_USER] | Current setting (maintained directly in production).                                          |
-| Effective        | N/A                           | Combination of previous Log Levels at runtime. The highest Log Level always "wins".                |
+| Effective        | N/A                                | Combination of previous Log Levels at runtime. The highest Log Level always "wins".           |
