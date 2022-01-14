@@ -40,8 +40,8 @@
 [TRBL_SHTG_DEBU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enter-Debug-Mode
 
 [ENHO_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements
-[ENHO_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements:-Exception-Mappers
-[ENHO_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Data-Containers
+[ENHO_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Add-Data-Container
+[ENHO_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Add-Exception-Mapper
 
 [NAMING]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Naming-conventions
 
@@ -95,8 +95,8 @@
   * [Log cannot be found][TRBL_SHTG_NFND]
   * [Enter Debug Mode][TRBL_SHTG_DEBU]
 * [Enhancements][ENHO_MAIN]
-  * [Data Containers][ENHO_DCON]
-  * [Exception Mappers][ENHO_CXMP]
+  * [Add Data Container][ENHO_DCON]
+  * [Add Exception Mapper][ENHO_CXMP]
 </details>
 
 <details><summary>[[Technical Documentation|Technical-Documentation]]</summary>
