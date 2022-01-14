@@ -1,7 +1,7 @@
 <!-- Links used on this page (Declaration) -->
-[FUNC_DOCU_ROOT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Functional-Documentation
-[TRBL_SHTG_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Troubleshooting
-[TRBL_SHTG_DEBU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enter-Debug-Mode
+[FUNC_DOCU_ROOT]: ./Functional-Documentation
+[TRBL_SHTG_MAIN]: ./Troubleshooting
+[TRBL_SHTG_DEBU]: ./Enter-Debug-Mode
 
 
 Whenever unexpected things happen, there will be an assertion in the code. All assertions are assigned to the checkpoint group **/USI/BAL_LOG_WRITER**, so that the behavior of the assertions can controlled via transaction **SAAB**.
