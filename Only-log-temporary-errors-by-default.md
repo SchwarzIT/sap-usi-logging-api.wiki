@@ -1,6 +1,8 @@
 <!-- Links used on this page (Declaration) -->
-[CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Log-Levels
-[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
+[CUST_ROOT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing
+[CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-Levels
+[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Product-specific-Log-Level
+
 
 Some errors occur permanently, others are temporary.
 
@@ -11,7 +13,8 @@ Logging nothing is almost as bad as the previous option, as developers could spe
 The ideal solution would be a good compromise between the two options, so the recommendation is to log only temporary errors by default.
 
 # How to achieve that
-The logging API uses [log levels][CUST_LGLV_MAIN] to control the detail level of the log.
+The logging API uses log levels to control the detail level of the log (see: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> 
+[Product specific Log Level][CUST_LGLV_PROD]).
 
 For each log message, a so-called problem class must be provided. The problem class indicates the severity of the message. A message passed to the log writer will only be logged if the severity of the message is high enough.
 
