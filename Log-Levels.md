@@ -1,6 +1,6 @@
 <!-- Links used on this page (Declaration) -->
-[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Product-specific-Log-Level
-[CUST_LGLV_USER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/User-specific-Log-Level
+[CUST_LGLV_PROD]: ./Product-specific-Log-Level
+[CUST_LGLV_USER]: ./User-specific-Log-Level
 
 
 Log levels control the behavior of the log writer at runtime.
