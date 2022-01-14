@@ -2,7 +2,6 @@
 [CX_API]: https://github.com/SchwarzIT/sap-usi-exception#exception-text-getter
 [CX_MAP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Exception-Mappers
 
-# What are exception mappers?
 Exception mappers are used to extract the relevant data from an exception while logging it.
 They are based on the interface **/USI/IF_BAL_EXCEPTION_MAPPER**, that offers two methods.
 
