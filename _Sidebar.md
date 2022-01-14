@@ -27,6 +27,7 @@
 [BEST_PRAC_OTBD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Only-log-temporary-errors-by-default
 
 [GET_STARTED_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Getting-started
+[GET_STARTED_DEMO]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Demo-Reports
 [GET_STARTED_CUST]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Project-specific-customizing
 [GET_STARTED_CREA]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Create-a-logger
 [GET_STARTED_GLGR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Get-existing-logger
@@ -84,6 +85,7 @@
   * [Avoid messages in business logic][BEST_PRAC_MESS]
   * [Log exceptions where you raise them][BEST_PRAC_LWYR]
 * [Getting started][GET_STARTED_MAIN]
+  * [Demo Reports][GET_STARTED_DEMO]
   * [Project specific customizing][GET_STARTED_CUST]
   * [Create a logger][GET_STARTED_CREA]
   * [Get existing logger][GET_STARTED_GLGR]
