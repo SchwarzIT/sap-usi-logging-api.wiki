@@ -36,8 +36,8 @@
 [GET_STARTED_FREE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Destroy-the-log
 
 [TRBL_SHTG_MAIN]: Troubleshooting
-[TRBL_SHTG_NFND]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Troubleshooting:-Log-cannot-be-found
-[TRBL_SHTG_DEBU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Troubleshooting:-Enter-Debug-Mode
+[TRBL_SHTG_NFND]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-cannot-be-found
+[TRBL_SHTG_DEBU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enter-Debug-Mode
 
 [ENHO_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements
 [ENHO_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements:-Exception-Mappers
