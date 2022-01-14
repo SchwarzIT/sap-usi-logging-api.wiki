@@ -1,7 +1,7 @@
 <!-- Links used on this page (Declaration) -->
 [EXCEPTION_API]:  https://github.com/SchwarzIT/sap-usi-exception#exception-text-getter
-[CUST_ROOT]:      https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing
-[CUST_CX_MAPPER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Exception-Mappers
+[CUST_ROOT]:      ./Customizing
+[CUST_CX_MAPPER]: ./Exception-Mappers
 
 
 
