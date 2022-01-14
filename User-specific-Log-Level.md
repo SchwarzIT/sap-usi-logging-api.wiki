@@ -28,10 +28,10 @@ The structure of all customizing tables has been documented in a unified format.
 
 # Defaults
 If no suitable customizing can be found, the following default values will be applied.
-| Fieldname | Default                                                                              |
-| --------- | ------------------------------------------------------------------------------------ |
-| LOG_LEVEL | 0 (Log completely deactivated)                                                       |
-| AUTO_SAVE | ABAP_FALSE: Keep AUTO_SAVE_PACKAGE_SIZE [Product-specific Log Level][CUST_LGLV_PROD] |
+| Fieldname | Default                                                                                |
+| --------- | -------------------------------------------------------------------------------------- |
+| LOG_LEVEL | 0 (Log completely deactivated)                                                         |
+| AUTO_SAVE | ABAP_FALSE: Keep AUTO_SAVE_PACKAGE_SIZE ([Product-specific Log Level][CUST_LGLV_PROD]) |
 
 # Auto-Save
 Setting the auto-save flag saves all messages directly.
