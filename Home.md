@@ -1,6 +1,6 @@
 <!-- Images used on this page (Declaration) -->
 <!-- [SLG1]: https://github.com/SchwarzIT/sap-usi-logging-api/blob/media/Screenshot_SLG1_Showcase_Data_Containers.png "Showcase Data Containers" -->
-[SLG1]: ../blob/media/Screenshot_SLG1_Showcase_Data_Containers.png "Showcase Data Containers"
+[SLG1]: ../../blob/media/Screenshot_SLG1_Showcase_Data_Containers.png "Showcase Data Containers"
 
 The USI Logging API allows the creation of complete, comprehensive logs with almost no effort and extends SAP's standard logging API by powerful features.
 
