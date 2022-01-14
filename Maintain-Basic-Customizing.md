@@ -1,20 +1,27 @@
 <!-- Links used on this page (Declaration) -->
-[EMAP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Exception-Mappers
-[LOBJ]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
-[DATA]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Relevant-Data-Containers
-[RTIM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Retention-Time
+[CUST_ROOT]:      https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing
+[CUST_CX_MAPPER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Exception-Mappers
+[CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-Levels
+[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Product-specific-Log-Level
+[CUST_LGLV_USER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/User-specific-Log-Level
+[CUST_LGLV_RTIM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Retention-Time
+
+
+
 
 This document contains the default customizing, that should be maintained once after installing the API.<br />
 All tables are maintained via transaction **SM30**.
 
 Please refer to the customizing documentation, for more information on the mentioned tables.
 
-# [/USI/BAL_CX_MAP][EMAP]
+# /USI/BAL_CX_MAP
+Details: [Customizing][CUST_ROOT] -> [Exception Mappers][CUST_CX_MAPPER]
 | EXCEPTION_CLASS | MAPPER_CLASS        |
 | --------------- | ------------------- |
 | IF_MESSAGE      | /USI/CL_BAL_EM_BASE |
 
-# [/USI/BAL_LV_LOBJ][LOBJ]
+# /USI/BAL_LV_LOBJ
+Details: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Product-specific Log Level][CUST_LGLV_PROD]
 | LOG_OBJECT       | SUB_OBJECT      | LOG_LEVEL | AUTO_SAVE_PACKAGE_SIZE |
 | ---------------- | --------------- | --------- | ---------------------- |
 | /USI/BAL         | WRONG_API_CALLS | 0         | 0                      |
@@ -22,7 +29,8 @@ Please refer to the customizing documentation, for more information on the menti
 | /USI/BAL_DEMO_02 |                 | 0         | 0                      |
 |                  |                 | 0         | 0                      |
 
-# [/USI/BAL_LV_DATA][DATA]
+# /USI/BAL_LV_DATA
+Details: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [User-specific Log Level][CUST_LGLV_USER]
 | CLASSNAME                      | LOG_OBJECT | SUB_OBJECT | MIN_LOG_LEVEL |
 | ------------------------------ | ---------- | ---------- | ------------- |
 | /USI/CL_BAL_DC_RETCODE_AND_MSG |            |            | 1             |
@@ -32,7 +40,8 @@ Please refer to the customizing documentation, for more information on the menti
 | /USI/CL_BAL_DC_HTML            |            |            | 6             |
 | /USI/CL_BAL_DC_ITAB            |            |            | 6             |
 
-# [/USI/BAL_LV_RTIM][RTIM]
+# /USI/BAL_LV_RTIM
+Details: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Retention time][CUST_LGLV_RTIM]
 | LOG_LEVEL | LOG_OBJECT | SUB_OBJECT | RETENTION_TIME | NO_EARLY_DELETE |
 | --------- | ---------- | ---------- | -------------- | --------------- |
 | 1         |            |            | 14             |                 |
