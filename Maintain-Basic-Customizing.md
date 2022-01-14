@@ -1,10 +1,10 @@
 <!-- Links used on this page (Declaration) -->
-[CUST_ROOT]:      https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing
-[CUST_CX_MAPPER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Exception-Mappers
-[CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-Levels
-[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Product-specific-Log-Level
-[CUST_LGLV_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Relevant-Data-Containers
-[CUST_LGLV_RTIM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Retention-Time
+[CUST_ROOT]:      ./Customizing
+[CUST_CX_MAPPER]: ./Exception-Mappers
+[CUST_LGLV_MAIN]: ./Log-Levels
+[CUST_LGLV_PROD]: ./Product-specific-Log-Level
+[CUST_LGLV_DCON]: ./Relevant-Data-Containers
+[CUST_LGLV_RTIM]: ./Retention-Time
 
 
 
