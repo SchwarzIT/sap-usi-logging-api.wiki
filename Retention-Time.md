@@ -1,5 +1,5 @@
 <!-- Links used on this page (Declaration) -->
-[CUST_GENE_INFO]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/General-Information
+[CUST_GENE_INFO]: ./General-Information
 
 Table name:     /USI/BAL_LV_RTIM<br />
 Maintained via: SM30
