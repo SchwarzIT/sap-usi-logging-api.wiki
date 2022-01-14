@@ -1,5 +1,5 @@
 <!-- Links used on this page (Declaration) -->
-[GET_STARTED_CLAI]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Claim-ownership
+[GET_STARTED_CLAI]: ./Claim-ownership
 
 A log writer is a singleton, that will be stored by the factory. Once created you can access that logger instance literally everywhere in your codebase by just calling the factory.
 
