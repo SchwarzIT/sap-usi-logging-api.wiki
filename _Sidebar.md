@@ -2,7 +2,7 @@
 [HOME]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki
 
 [INST_DEPE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Dependencies
-[INST_DELE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Installation-Guide%3A-Integrate-deletion-logic
+[INST_DELE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Integrate-deletion-logic
 [INST_JOBS]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Installation-Guide%3A-Schedule-periodic-jobs
 [INST_CUST]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Installation-Guide%3A-Maintain-Basic-Customizing
 
