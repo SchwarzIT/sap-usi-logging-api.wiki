@@ -1,18 +1,20 @@
 <!-- Links used on this page (Declaration) -->
-[LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
-[STRU_DOCU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-General-Information
+[CUST_GENE_INFO]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/General-Information
+[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Product-specific-Log-Level
+
+
 
 Table name:     /USI/BAL_LV_USER<br />
 Maintained via: SM30
 
-If the [product-specific logger settings][LGLV_PROD] are not producing a log, that is verbose enough to analyze an issue, they can be overwritten as a current setting.
+If the [Product-specific Log Level][CUST_LGLV_PROD] does not produce a log, that is verbose enough to analyze an issue, it can be overwritten as a current setting.
 
 You can change these settings directly in the productive system.
 
 # Structure
 The structure of all customizing tables has been documented in a unified format. 
 
-The [General Information page][STRU_DOCU] explains how this documentation is to be read.
+[General Information][CUST_GENE_INFO] explains how this documentation is to be read.
 
 | Fieldname  | Fieldtype | Filter-Priority | Description                                                                                        |
 | ---------- | --------- | --------------- | -------------------------------------------------------------------------------------------------- |
@@ -22,14 +24,14 @@ The [General Information page][STRU_DOCU] explains how this documentation is to 
 | LOG_OBJECT | `Filter`  | 1               | Log object                                                                                         |
 | SUB_OBJECT | `Filter`  | 2               | Sub object                                                                                         |
 | LOG_LEVEL  | `Data`    |                 | Assigned Log-Level                                                                                 |
-| AUTO_SAVE  | `Data`    |                 | ABAP_TRUE: Overwrite [/USI/BAL_LV_LOBJ][LGLV_PROD]-AUTO_SAVE_PACKAGE_SIZE with 1      |
+| AUTO_SAVE  | `Data`    |                 | ABAP_TRUE: Overwrite [/USI/BAL_LV_LOBJ][CUST_LGLV_PROD]-AUTO_SAVE_PACKAGE_SIZE with 1      |
 
 # Defaults
 If no suitable customizing can be found, the following default values will be applied.
-| Fieldname | Default                                                                             |
-| --------- | ----------------------------------------------------------------------------------- |
-| LOG_LEVEL | 0 (Log completely deactivated)                                                      |
-| AUTO_SAVE | ABAP_FALSE (Keep [/USI/BAL_LV_LOBJ][LGLV_PROD]-AUTO_SAVE_PACKAGE_SIZE) |
+| Fieldname | Default                                                                     |
+| --------- | --------------------------------------------------------------------------- |
+| LOG_LEVEL | 0 (Log completely deactivated)                                              |
+| AUTO_SAVE | ABAP_FALSE (Keep [/USI/BAL_LV_LOBJ][CUST_LGLV_PROD]-AUTO_SAVE_PACKAGE_SIZE) |
 
 # Auto-Save
 Setting the auto-save flag saves all messages directly.
