@@ -1,6 +1,6 @@
 <!-- Links used on this page (Declaration) -->
-[ENHO_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements:-Exception-Mappers
-[ENHO_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements:-Data-Containers
+[ENHO_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Add-Data-Container
+[ENHO_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Add-Exception-Mapper
 
 # Solution prefix
 The solution specific prefix for the API is "BAL" (Basis application log).
