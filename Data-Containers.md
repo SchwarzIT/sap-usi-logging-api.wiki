@@ -4,7 +4,6 @@
 <!-- Images used on this page (Declaration) -->
 [DATA_CONT]: https://github.com/SchwarzIT/sap-usi-logging-api/blob/media/SLG1_Message_Details_Data_Containers.png "SLG1: Popup with Data Containers"
 
-# What are data containers?
 Data containers can be used to attach virtually any kind of data to a log message. The data will accessible in SLG1 while displaying a log.
 
 Depending on the type of the data container, it might display detail information or navigate somewhere.
