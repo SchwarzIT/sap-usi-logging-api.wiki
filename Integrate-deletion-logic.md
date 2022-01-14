@@ -1,4 +1,3 @@
-# Purpose
 The API can store so-called "data containers" for each logged message. Data containers can store virtually any kind of data, you might need to analyze an issue (e.g. the callstack, internal tables, etc.). Their data will be saved in the database table /USI/BAL_DATA. This data becomes obsolete when a log is deleted, so it must be deleted as well.
 
 The API comes with a function module, that will get the job done, but you need to integrate this function into the SAP standard deletion logic for application logs.
