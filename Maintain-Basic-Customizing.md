@@ -21,7 +21,7 @@ Details: [Customizing][CUST_ROOT] -> [Exception Mappers][CUST_CX_MAPPER]
 | IF_MESSAGE      | /USI/CL_BAL_EM_BASE |
 
 # /USI/BAL_LV_LOBJ
-Details: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Product-specific Log Level][CUST_LGLV_PROD]
+Details: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Product specific Log Level][CUST_LGLV_PROD]
 | LOG_OBJECT       | SUB_OBJECT      | LOG_LEVEL | AUTO_SAVE_PACKAGE_SIZE |
 | ---------------- | --------------- | --------- | ---------------------- |
 | /USI/BAL         | WRONG_API_CALLS | 0         | 0                      |
