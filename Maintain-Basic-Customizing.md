@@ -3,7 +3,7 @@
 [CUST_CX_MAPPER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Exception-Mappers
 [CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-Levels
 [CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Product-specific-Log-Level
-[CUST_LGLV_USER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/User-specific-Log-Level
+[CUST_LGLV_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Relevant-Data-Containers
 [CUST_LGLV_RTIM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Retention-Time
 
 
@@ -30,7 +30,7 @@ Details: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Product-sp
 |                  |                 | 0         | 0                      |
 
 # /USI/BAL_LV_DATA
-Details: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [User-specific Log Level][CUST_LGLV_USER]
+Details: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Relevant Data containers][CUST_LGLV_DCON]
 | CLASSNAME                      | LOG_OBJECT | SUB_OBJECT | MIN_LOG_LEVEL |
 | ------------------------------ | ---------- | ---------- | ------------- |
 | /USI/CL_BAL_DC_RETCODE_AND_MSG |            |            | 1             |
