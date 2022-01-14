@@ -7,7 +7,7 @@
 Table name:     /USI/BAL_LV_USER<br />
 Maintained via: SM30
 
-If the [Product-specific Log Level][CUST_LGLV_PROD] does not produce a log, that is verbose enough to analyze an issue, it can be overwritten as a current setting.
+If the [Product specific Log Level][CUST_LGLV_PROD] does not produce a log, that is verbose enough to analyze an issue, it can be overwritten as a current setting.
 
 You can change these settings directly in the productive system.
 
@@ -24,14 +24,14 @@ The structure of all customizing tables has been documented in a unified format.
 | LOG_OBJECT | `Filter`  | 1               | Log object                                                                                         |
 | SUB_OBJECT | `Filter`  | 2               | Sub object                                                                                         |
 | LOG_LEVEL  | `Data`    |                 | Assigned Log-Level                                                                                 |
-| AUTO_SAVE  | `Data`    |                 | ABAP_TRUE: Overwrite AUTO_SAVE_PACKAGE_SIZE with 1 ([Product-specific Log Level][CUST_LGLV_PROD])  |
+| AUTO_SAVE  | `Data`    |                 | ABAP_TRUE: Overwrite AUTO_SAVE_PACKAGE_SIZE with 1 ([Product specific Log Level][CUST_LGLV_PROD])  |
 
 # Defaults
 If no suitable customizing can be found, the following default values will be applied.
 | Fieldname | Default                                                                                |
 | --------- | -------------------------------------------------------------------------------------- |
 | LOG_LEVEL | 0 (Log completely deactivated)                                                         |
-| AUTO_SAVE | ABAP_FALSE: Keep AUTO_SAVE_PACKAGE_SIZE ([Product-specific Log Level][CUST_LGLV_PROD]) |
+| AUTO_SAVE | ABAP_FALSE: Keep AUTO_SAVE_PACKAGE_SIZE ([Product specific Log Level][CUST_LGLV_PROD]) |
 
 # Auto-Save
 Setting the auto-save flag saves all messages directly.
