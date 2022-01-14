@@ -14,10 +14,10 @@
 [CUST_LGLV_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Relevant-Data-Containers
 [CUST_LGLV_RTIM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Retention-Time
 
-[CONCEPT_ONELOG]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-One-Log
+[CONCEPT_ONELOG]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/One-Log
 [CONCEPT_OWNRSP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Loggers-have-owners
-[CONCEPT_EXCEPT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-Exceptions
-[CONCEPT_ASSERT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts:-Assertions
+[CONCEPT_EXCEPT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Exceptions
+[CONCEPT_ASSERT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Assertions
 
 [BEST_PRAC_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices
 [BEST_PRAC_PRIV]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Leave-private-components-alone
