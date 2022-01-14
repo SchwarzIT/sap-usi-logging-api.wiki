@@ -2,7 +2,6 @@
 [LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
 [LGLV_USER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-User-specific-Log-Level
 
-# What are Log Levels?
 Log levels control the behavior of the log writer at runtime.
 
 They are a custom construct, that strongly correlates with the "Problem Classes" used by SAPs standard logging API to express the severity of a log message.
