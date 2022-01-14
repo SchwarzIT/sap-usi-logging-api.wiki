@@ -1,50 +1,50 @@
 <!-- Links used on this page (Declaration) -->
-[HOME]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki
+[HOME]: ./Home
 
-[INST_DEPE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Dependencies
-[INST_DELE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Integrate-deletion-logic
-[INST_JOBS]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Schedule-periodic-jobs
-[INST_CUST]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Maintain-Basic-Customizing
+[INST_DEPE]: ./Dependencies
+[INST_DELE]: ./Integrate-deletion-logic
+[INST_JOBS]: ./Schedule-periodic-jobs
+[INST_CUST]: ./Maintain-Basic-Customizing
 
-[CUST_GENE_INFO]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/General-Information
-[CUST_CX_MAPPER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Exception-Mappers
-[CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-Levels
-[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Product-specific-Log-Level
-[CUST_LGLV_USER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/User-specific-Log-Level
-[CUST_LGLV_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Relevant-Data-Containers
-[CUST_LGLV_RTIM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Retention-Time
+[CUST_GENE_INFO]: ./General-Information
+[CUST_CX_MAPPER]: ./Exception-Mappers
+[CUST_LGLV_MAIN]: ./Log-Levels
+[CUST_LGLV_PROD]: ./Product-specific-Log-Level
+[CUST_LGLV_USER]: ./User-specific-Log-Level
+[CUST_LGLV_DCON]: ./Relevant-Data-Containers
+[CUST_LGLV_RTIM]: ./Retention-Time
 
-[CONCEPT_ONELOG]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/One-Log
-[CONCEPT_OWNRSP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Loggers-have-owners
-[CONCEPT_EXCEPT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Exceptions
-[CONCEPT_ASSERT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Assertions
+[CONCEPT_ONELOG]: ./One-Log
+[CONCEPT_OWNRSP]: ./Loggers-have-owners
+[CONCEPT_EXCEPT]: ./Exceptions
+[CONCEPT_ASSERT]: ./Assertions
 
-[BEST_PRAC_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices
-[BEST_PRAC_PRIV]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Leave-private-components-alone
-[BEST_PRAC_USEC]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-based-on-use-cases
-[BEST_PRAC_MESS]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Avoid-messages-in-business-logic
-[BEST_PRAC_LWYR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-exceptions-where-you-raise-them
-[BEST_PRAC_OTBD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Only-log-temporary-errors-by-default
+[BEST_PRAC_MAIN]: ./Best-Practices
+[BEST_PRAC_PRIV]: ./Leave-private-components-alone
+[BEST_PRAC_USEC]: ./Log-based-on-use-cases
+[BEST_PRAC_MESS]: ./Avoid-messages-in-business-logic
+[BEST_PRAC_LWYR]: ./Log-exceptions-where-you-raise-them
+[BEST_PRAC_OTBD]: ./Only-log-temporary-errors-by-default
 
-[GET_STARTED_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Getting-started
-[GET_STARTED_DEMO]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Demo-Reports
-[GET_STARTED_CUST]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Project-specific-customizing
-[GET_STARTED_CREA]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Create-a-logger
-[GET_STARTED_GLGR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Get-existing-logger
-[GET_STARTED_CLAI]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Claim-ownership
-[GET_STARTED_ADDM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Add-messages
-[GET_STARTED_SAVE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Save-the-log
-[GET_STARTED_FREE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Destroy-the-log
+[GET_STARTED_MAIN]: ./Getting-started
+[GET_STARTED_DEMO]: ./Demo-Reports
+[GET_STARTED_CUST]: ./Project-specific-customizing
+[GET_STARTED_CREA]: ./Create-a-logger
+[GET_STARTED_GLGR]: ./Get-existing-logger
+[GET_STARTED_CLAI]: ./Claim-ownership
+[GET_STARTED_ADDM]: ./Add-messages
+[GET_STARTED_SAVE]: ./Save-the-log
+[GET_STARTED_FREE]: ./Destroy-the-log
 
 [TRBL_SHTG_MAIN]: Troubleshooting
-[TRBL_SHTG_NFND]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-cannot-be-found
-[TRBL_SHTG_DEBU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enter-Debug-Mode
+[TRBL_SHTG_NFND]: ./Log-cannot-be-found
+[TRBL_SHTG_DEBU]: ./Enter-Debug-Mode
 
-[ENHO_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements
-[ENHO_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Add-Data-Container
-[ENHO_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Add-Exception-Mapper
+[ENHO_MAIN]: ./Enhancements
+[ENHO_DCON]: ./Add-Data-Container
+[ENHO_CXMP]: ./Add-Exception-Mapper
 
-[NAMING]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Naming-conventions
+[NAMING]: ./Naming-conventions
 
 <!-- Navigation structure -->
 [HOME][HOME]
