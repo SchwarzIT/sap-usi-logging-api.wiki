@@ -1,5 +1,5 @@
 <!-- Links used on this page (Declaration) -->
-[STRU_DOCU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-General-Information
+[CUST_GENE_INFO]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/General-Information
 
 Table name:     /USI/BAL_LV_DATA<br />
 Maintained via: SM30
@@ -9,7 +9,7 @@ Some data containers can contain large amounts of data. As you might not want to
 # Structure
 The structure of all customizing tables has been documented in a unified format. 
 
-The [General Information page][STRU_DOCU] explains how this documentation is to be read.
+[General Information][CUST_GENE_INFO] explains how this documentation is to be read.
 
 | Fieldname       | Fieldtype | Filter-Priority | Description                                           |
 | --------------- | --------- | --------------- | ----------------------------------------------------- |
