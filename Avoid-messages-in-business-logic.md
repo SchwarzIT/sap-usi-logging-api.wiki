@@ -1,5 +1,9 @@
 <!-- Links used on this page (Declaration) -->
-[AUTO_SAVE]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-User-specific-Log-Level#auto-save
+[CUST_ROOT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing
+[CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-Levels
+[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Product-specific-Log-Level
+[CUST_LGLV_USER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/User-specific-Log-Level
+
 
 
 Messages should only be sent by the main method that controls the processing.
@@ -31,9 +35,11 @@ As the message statement would stop PAI-processing, method handle_use_case( ) wo
 
 This would leave you with "some random error" message, but without a log.
 
-HINT: If you should ever screw this up, check the auto-save-feature, that can be turned on in the [user-specific customizing][AUTO_SAVE]. It could be very helpful in tracking down the responsible code location.
+**HINT**: If you should ever screw this up, check the auto-save-feature. It could be very helpful in tracking down the responsible code location. There are two ways to activate the feature:
+* Permanently: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Product specific Log Level][CUST_LGLV_PROD]
+* Temporarily: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [User specific Log Level][CUST_LGLV_USER]
 
-HINT 2: If you have to call legacy code or external APIs, that might send messages, you could encapsulate the call in a function module. If said function module has an exception 'ERROR_MESSAGE' will result in SY-SUBRC being <> 0. You can obtain the message text from the SY-MSG*-Fields in that case.
+**HINT 2**: If you have to call legacy code or external APIs, that might send messages, you could encapsulate the call in a function module. If said function module has an exception 'ERROR_MESSAGE' will result in SY-SUBRC being <> 0. You can obtain the message text from the SY-MSG*-Fields in that case.
 
 # A better way
 The following code avoids this issue by using object oriented exceptions.
