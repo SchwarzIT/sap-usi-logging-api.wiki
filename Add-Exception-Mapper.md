@@ -1,6 +1,10 @@
 <!-- Links used on this page (Declaration) -->
-[CX_API]: https://github.com/SchwarzIT/sap-usi-exception#exception-text-getter
-[CX_MAP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Exception-Mappers
+[EXCEPTION_API]:  https://github.com/SchwarzIT/sap-usi-exception#exception-text-getter
+[CUST_ROOT]:      https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing
+[CUST_CX_MAPPER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Exception-Mappers
+
+
+
 
 Exception mappers are used to extract the relevant data from an exception while logging it.
 They are based on the interface **/USI/IF_BAL_EXCEPTION_MAPPER**, that offers two methods.
@@ -11,7 +15,7 @@ Chances are you will never need your own exception mapper.
 You would only need one, if you had an exception class, that contained additional data (such as e.g. an internal table), that is **NOT** encapsulated in a data container. Before writing a custom mapper for that, I would rather recommend, to encapsulate the additional data in a data container and to use the standard mapper, as this is more straigthforward.
 
 # Method GET_T100_MESSAGE
-All implementations should delegate the call to the [text getter of the Exception API][CX_API].
+All implementations should delegate the call to the [text getter of the Exception API][EXCEPTION_API].
 
 If the text getter should not work, as expected a new plugin class for the text getter might be needed.
 Please refer to the linked documentation to find out, how to create it.
@@ -30,4 +34,4 @@ If you should ever need a custom exception mapper, I would recommend to copy the
 After that, just enhance the method /USI/IF_BAL_EXCEPTION_MAPPER~GET_DATA_CONTAINERS as needed.
 
 # Integration
-Once created a new mapper has to be maintained in the [customizing][CX_MAP].
+Once created a new mapper has to be maintained in the customizing (see: [Customizing][CUST_ROOT] -> [Exception Mappers][CUST_CX_MAPPER]).
