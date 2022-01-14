@@ -61,8 +61,8 @@
 * [General Information][CUST_GENE_INFO]
 * [Exception Mappers][CUST_CX_MAPPER]
 * [Log Levels][CUST_LGLV_MAIN]
-  * [Product-specific Log Level][CUST_LGLV_PROD]
-  * [User-specific Log Level][CUST_LGLV_USER]
+  * [Product specific Log Level][CUST_LGLV_PROD]
+  * [User specific Log Level][CUST_LGLV_USER]
   * [Relevant Data containers][CUST_LGLV_DCON]
   * [Retention time][CUST_LGLV_RTIM]
 </details>
