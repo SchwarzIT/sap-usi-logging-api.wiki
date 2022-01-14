@@ -1,13 +1,13 @@
 <!-- Links used on this page (Declaration) -->
-[CUST_ROOT]:      https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing
-[CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-Levels
-[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Product-specific-Log-Level
-[CUST_LGLV_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Relevant-Data-Containers
-[CUST_LGLV_RTIM]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Retention-Time
+[CUST_ROOT]:      ./Customizing
+[CUST_LGLV_MAIN]: ./Log-Levels
+[CUST_LGLV_PROD]: ./Product-specific-Log-Level
+[CUST_LGLV_DCON]: ./Relevant-Data-Containers
+[CUST_LGLV_RTIM]: ./Retention-Time
 
-[BEST_PRAC_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices
-[BEST_PRAC_USEC]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-based-on-use-cases
-[BEST_PRAC_OTBD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Only-log-temporary-errors-by-default
+[BEST_PRAC_MAIN]: ./Best-Practices
+[BEST_PRAC_USEC]: ./Log-based-on-use-cases
+[BEST_PRAC_OTBD]: ./Only-log-temporary-errors-by-default
 
 
 
