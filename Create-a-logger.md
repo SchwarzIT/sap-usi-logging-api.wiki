@@ -1,14 +1,14 @@
 <!-- Links used on this page (Declaration) -->
-[CUST_ROOT]:      https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing
-[CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-Levels
-[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Product-specific-Log-Level
-[CUST_LGLV_USER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/User-specific-Log-Level
+[CUST_ROOT]:      ./Customizing
+[CUST_LGLV_MAIN]: ./Log-Levels
+[CUST_LGLV_PROD]: ./Product-specific-Log-Level
+[CUST_LGLV_USER]: ./User-specific-Log-Level
 
-[CONCEPT_ROOT]:   https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts
-[CONCEPT_ONELOG]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/One-Log
+[CONCEPT_ROOT]:   ./Central-Concepts
+[CONCEPT_ONELOG]: ./One-Log
 
-[TRBL_SHTG_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Troubleshooting
-[TRBL_SHTG_NFND]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-cannot-be-found
+[TRBL_SHTG_MAIN]: ./Troubleshooting
+[TRBL_SHTG_NFND]: ./Log-cannot-be-found
 
 
 
