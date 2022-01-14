@@ -41,7 +41,7 @@
 
 [ENHO_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements
 [ENHO_CXMP]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements:-Exception-Mappers
-[ENHO_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Enhancements:-Data-Containers
+[ENHO_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Data-Containers
 
 [NAMING]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Naming-conventions
 
