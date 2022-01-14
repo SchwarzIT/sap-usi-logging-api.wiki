@@ -1,7 +1,7 @@
 <!-- Links used on this page (Declaration) -->
-[CUST_ROOT]:      https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing
-[CUST_LGLV_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-Levels
-[CUST_LGLV_DCON]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Relevant-Data-Containers
+[CUST_ROOT]:      ./Customizing
+[CUST_LGLV_MAIN]: ./Log-Levels
+[CUST_LGLV_DCON]: ./Relevant-Data-Containers
 
 <!-- Images used on this page (Declaration) -->
 [DATA_CONT]: https://github.com/SchwarzIT/sap-usi-logging-api/blob/media/SLG1_Message_Details_Data_Containers.png "SLG1: Popup with Data Containers"
