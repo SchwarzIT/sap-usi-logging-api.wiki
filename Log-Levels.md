@@ -1,6 +1,7 @@
 <!-- Links used on this page (Declaration) -->
-[LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-Product-specific-Log-Level
-[LGLV_USER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-User-specific-Log-Level
+[CUST_LGLV_PROD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Product-specific-Log-Level
+[CUST_LGLV_USER]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/User-specific-Log-Level
+
 
 Log levels control the behavior of the log writer at runtime.
 
@@ -18,8 +19,8 @@ They are a custom construct, that strongly correlates with the "Problem Classes"
 
 # Types of Log Levels
 The logging API knows different types of Log Levels:
-| Log Level Type   | Database Table                | Description                                                                                    |
-| -----------------| ----------------------------- | ---------------------------------------------------------------------------------------------- |
-| Product-specific | [/USI/BAL_LV_LOBJ][LGLV_PROD] | Customized by the developer. Defines the bare minimum, that needs to be logged no matter what. |
-| User-specific    | [/USI/BAL_LV_USER][LGLV_USER] | Current setting (maintained directly in production).                                           |
-| Effective        | N/A                           | Combination of previous Log Levels at runtime. The highest Log Level always "wins".            |
+| Log Level Type   | Database Table                | Description                                                                                        |
+| -----------------| ----------------------------- | -------------------------------------------------------------------------------------------------- |
+| Product-specific | [/USI/BAL_LV_LOBJ][CUST_LGLV_PROD] | Customized by the developer. Defines the bare minimum that needs to be logged no matter what. |
+| User-specific    | [/USI/BAL_LV_USER][CUST_LGLV_USER] | Current setting (maintained directly in production).                                          |
+| Effective        | N/A                           | Combination of previous Log Levels at runtime. The highest Log Level always "wins".                |
