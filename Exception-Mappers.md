@@ -1,7 +1,6 @@
 <!-- Links used on this page (Declaration) -->
 [STRU_DOCU]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Customizing%3A-General-Information
 
-# Gereral Information
 Table name:     /USI/BAL_CX_MAP<br />
 Maintained via: SM30
 
