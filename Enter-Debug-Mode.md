@@ -1,7 +1,7 @@
 <!-- Links used on this page (Declaration) -->
-[CONCEPT_ROOT]:   https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Central-Concepts
-[CONCEPT_EXCEPT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Exceptions
-[CONCEPT_ASSERT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Assertions
+[CONCEPT_ROOT]:   ./Central-Concepts
+[CONCEPT_EXCEPT]: ./Exceptions
+[CONCEPT_ASSERT]: ./Assertions
 
 <!-- Images used on this page (Declaration) -->
 [SAAB_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/blob/media/SAAB_Main_Screen.png "Transaction SAAB - Main Screen"
