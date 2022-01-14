@@ -20,11 +20,11 @@
 [CONCEPT_ASSERT]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Assertions
 
 [BEST_PRAC_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices
-[BEST_PRAC_PRIV]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Leave-private-components-alone
-[BEST_PRAC_USEC]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Log-based-on-use-cases
-[BEST_PRAC_MESS]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Avoid-messages-in-business-logic
-[BEST_PRAC_LWYR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Log-exceptions-where-you-raise-them
-[BEST_PRAC_OTBD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Best-Practices:-Only-log-temporary-errors-by-default
+[BEST_PRAC_PRIV]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Leave-private-components-alone
+[BEST_PRAC_USEC]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-based-on-use-cases
+[BEST_PRAC_MESS]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Avoid-messages-in-business-logic
+[BEST_PRAC_LWYR]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Log-exceptions-where-you-raise-them
+[BEST_PRAC_OTBD]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Only-log-temporary-errors-by-default
 
 [GET_STARTED_MAIN]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Getting-started
 [GET_STARTED_CUST]: https://github.com/SchwarzIT/sap-usi-logging-api/wiki/Project-specific-customizing
