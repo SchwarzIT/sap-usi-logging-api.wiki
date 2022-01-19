@@ -4,7 +4,6 @@
 
 
 
-# Naming convention
 The solution specific abbreviation for the API is "BAL" (Basis application log).  
 It has to be used in every object name to indicate that the object belongs to the API.
 
