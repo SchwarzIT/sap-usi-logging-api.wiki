@@ -7,15 +7,15 @@
 The solution specific abbreviation for the API is "BAL" (Basis application log).  
 It has to be used in every object name to indicate that the object belongs to the API.
 
-The names of all development objects should follow the pattern "/USI/BAL_<meaningful name>".  
+The names of all development objects should follow the pattern "/USI/BAL_&lt;meaningful name&gt;".  
 Exceptions from this rule are listed in the table below.
 
-| Object Type     | Naming convention             | Example              |
-| --------------- | ----------------------------- | -------------------- |
-| Exception class | /USI/CX_BAL_<meaningful name> | /USI/CX_BAL_DB_ERROR |
-| Class           | /USI/CL_BAL_<meaningful name> | /USI/CL_BAL_LOGGER   |
-| Interface       | /USI/IF_BAL_<meaningful name> | /USI/IF_BAL_LOGGER   |
-| Lock Object     | /USI/E_BAL_<meaningful name>  | /USI/E_BAL_LOG       |
+| Object Type     | Naming convention                   | Example              |
+| --------------- | ----------------------------------- | -------------------- |
+| Exception class | /USI/CX_BAL_&lt;meaningful name&gt; | /USI/CX_BAL_DB_ERROR |
+| Class           | /USI/CL_BAL_&lt;meaningful name&gt; | /USI/CL_BAL_LOGGER   |
+| Interface       | /USI/IF_BAL_&lt;meaningful name&gt; | /USI/IF_BAL_LOGGER   |
+| Lock Object     | /USI/E_BAL_&lt;meaningful name&gt;  | /USI/E_BAL_LOG       |
 
 # Prefixes for classnames
 The API has an internal naming convention for certain class types that shall add a little more structure.
