@@ -5,12 +5,22 @@
 
 
 # Solution prefix
-The solution specific prefix for the API is "BAL" (Basis application log).
+The solution specific abbreviation for the API is "BAL" (Basis application log).  
+Please ensure, that you are using this abbreviation in the name of every new object you create.
 
-Please ensure, that you are using this prefix in the name of every new object you create.
+# Naming convention
+The names of all development objects should follow the pattern "/USI/BAL_<meaningful name>".  
+Exceptions from this rule are listed in the table below.
+
+| Object Type     | Naming convention             | Example              |
+| --------------- | ----------------------------- | -------------------- |
+| Exception class | /USI/CX_BAL_<meaningful name> | /USI/CX_BAL_DB_ERROR |
+| Class           | /USI/CL_BAL_<meaningful name> | /USI/CL_BAL_LOGGER   |
+| Interface       | /USI/IF_BAL_<meaningful name> | /USI/IF_BAL_LOGGER   |
+| Lock Object     | /USI/E_BAL_<meaningful name>  | /USI/E_BAL_LOG       |
 
 # Prefixes for classnames
-The API has an internal naming convention for classes that shall add a little more structure.
+The API has an internal naming convention for certain class types that shall add a little more structure.
 
 When enhancing the API please ensure, that you stick to this convention. This is especially important, if the classes are used externally like e.g. the data containers. A unified naming convention will make it a lot easier for the users to find the classes, they are looking for.
 
