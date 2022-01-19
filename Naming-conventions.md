@@ -4,11 +4,10 @@
 
 
 
-# Solution prefix
-The solution specific abbreviation for the API is "BAL" (Basis application log).  
-Please ensure, that you are using this abbreviation in the name of every new object you create.
-
 # Naming convention
+The solution specific abbreviation for the API is "BAL" (Basis application log).  
+It has to be used in every object name to indicate that the object belongs to the API.
+
 The names of all development objects should follow the pattern "/USI/BAL_<meaningful name>".  
 Exceptions from this rule are listed in the table below.
 
