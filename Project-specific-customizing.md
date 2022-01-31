@@ -5,6 +5,7 @@
 [CUST_LGLV_DCON]: ./Relevant-Data-Containers
 [CUST_LGLV_RTIM]: ./Retention-Time
 
+[FUNC_DOC_MAIN]:  ./Functional-Documentation
 [BEST_PRAC_MAIN]: ./Best-Practices
 [BEST_PRAC_USEC]: ./Log-based-on-use-cases
 [BEST_PRAC_OTBD]: ./Only-log-temporary-errors-by-default
@@ -15,7 +16,7 @@
 # Define Log Objects
 Before integrating the API into a new project you need to define a log object and subobjects in transaction **SLG0**.
 
-Please refer to the best practices in order to get that right (see: [Best Practices][BEST_PRAC_MAIN] -> [Log based on use cases][BEST_PRAC_USEC]).
+Please refer to the best practices in order to get that right (see: [Functional Documentation][FUNC_DOC_MAIN] -> [Best Practices][BEST_PRAC_MAIN] -> [Log based on use cases][BEST_PRAC_USEC]).
 
 # Customize your project
 The bare minimum that needs to be customized for every application is the product specific log level (see: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Product specific Log Level][CUST_LGLV_PROD]). It is recommended to log only temporary errors by default (see: [Best Practices][BEST_PRAC_MAIN] -> [Only log temporary errors by default][BEST_PRAC_OTBD]).
