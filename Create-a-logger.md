@@ -14,11 +14,9 @@
 
 The first step is to call the central factory in order to create the logger.
 ```ABAP
-DATA(logger) = /usi/cl_bal_factory=>get_instance( )->create_new_logger(
-                 i_log_object  = 'ZMY_REPORT'
-                 i_sub_object  = 'DELETE_USER'
-                 i_external_id = i_username
-               ).
+DATA(logger) = /usi/cl_bal_factory=>get_instance( )->create_new_logger( i_log_object  = 'ZMY_REPORT'
+                                                                        i_sub_object  = 'DELETE_USER'
+                                                                        i_external_id = i_username ).
 ```
 # Parameters
 | Name          | Mandatory?                    | Description |
