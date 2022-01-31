@@ -78,12 +78,6 @@
 
 <details><summary>[[Functional Documentation|Functional-Documentation]]</summary>
 
-* [Best Practices][BEST_PRAC_MAIN]
-  * [Leave private components alone][BEST_PRAC_PRIV]
-  * [Log based on use cases][BEST_PRAC_USEC]
-  * [Only log temporary errors by default][BEST_PRAC_OTBD]
-  * [Avoid messages in business logic][BEST_PRAC_MESS]
-  * [Log exceptions where you raise them][BEST_PRAC_LWYR]
 * [Getting started][GET_STARTED_MAIN]
   * [Demo Reports][GET_STARTED_DEMO]
   * [Project specific customizing][GET_STARTED_CUST]
@@ -93,6 +87,12 @@
   * [Add messages][GET_STARTED_ADDM]
   * [Save the log][GET_STARTED_SAVE]
   * [Destroy the log][GET_STARTED_FREE]
+* [Best Practices][BEST_PRAC_MAIN]
+  * [Leave private components alone][BEST_PRAC_PRIV]
+  * [Log based on use cases][BEST_PRAC_USEC]
+  * [Only log temporary errors by default][BEST_PRAC_OTBD]
+  * [Avoid messages in business logic][BEST_PRAC_MESS]
+  * [Log exceptions where you raise them][BEST_PRAC_LWYR]
 * [Troubleshooting][TRBL_SHTG_MAIN]
   * [Log cannot be found][TRBL_SHTG_NFND]
   * [Enter Debug Mode][TRBL_SHTG_DEBU]
