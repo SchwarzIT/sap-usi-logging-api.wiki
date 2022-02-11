@@ -58,7 +58,7 @@
 * [Integrate deletion logic][INST_DELE]
 * [Schedule periodic jobs][INST_JOBS]
 * [Maintain Basic Customizing][INST_CUST]
-* [Create LogObjects][INST_SLG0]
+* [Create Log Objects][INST_SLG0]
 </details>
 
 <details><summary>[[Customizing|Customizing]]</summary>
