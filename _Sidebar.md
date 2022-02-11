@@ -4,9 +4,9 @@
 [INST_SETU]: ./System-Setup
 [INST_DEPE]: ./Dependencies
 [INST_DELE]: ./Integrate-deletion-logic
+[INST_SLG0]: ./Create-Log-Objects
 [INST_JOBS]: ./Schedule-periodic-jobs
 [INST_CUST]: ./Maintain-Basic-Customizing
-[INST_SLG0]: ./Create-Log-Objects
 
 [CUST_GENE_INFO]: ./General-Information
 [CUST_CX_MAPPER]: ./Exception-Mappers
@@ -56,9 +56,9 @@
 * [System Setup][INST_SETU]
 * [Dependencies][INST_DEPE]
 * [Integrate deletion logic][INST_DELE]
+* [Create Log Objects][INST_SLG0]
 * [Schedule periodic jobs][INST_JOBS]
 * [Maintain Basic Customizing][INST_CUST]
-* [Create Log Objects][INST_SLG0]
 </details>
 
 <details><summary>[[Customizing|Customizing]]</summary>
