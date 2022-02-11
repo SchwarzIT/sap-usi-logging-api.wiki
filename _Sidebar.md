@@ -5,6 +5,7 @@
 [INST_DELE]: ./Integrate-deletion-logic
 [INST_JOBS]: ./Schedule-periodic-jobs
 [INST_CUST]: ./Maintain-Basic-Customizing
+[INST_SLG0]: ./Create-Log-Objects
 
 [CUST_GENE_INFO]: ./General-Information
 [CUST_CX_MAPPER]: ./Exception-Mappers
@@ -55,6 +56,7 @@
 * [Integrate deletion logic][INST_DELE]
 * [Schedule periodic jobs][INST_JOBS]
 * [Maintain Basic Customizing][INST_CUST]
+* [Create LogObjects][INST_SLG0]
 </details>
 
 <details><summary>[[Customizing|Customizing]]</summary>
