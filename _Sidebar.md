@@ -1,6 +1,7 @@
 <!-- Links used on this page (Declaration) -->
 [HOME]: ./Home
 
+[INST_SETU]: ./System-Setup
 [INST_DEPE]: ./Dependencies
 [INST_DELE]: ./Integrate-deletion-logic
 [INST_JOBS]: ./Schedule-periodic-jobs
@@ -52,6 +53,7 @@
 
 <details><summary>[[Installation Guide|Installation-Guide]]</summary>
 
+* [System Setup][INST_SETU]
 * [Dependencies][INST_DEPE]
 * [Integrate deletion logic][INST_DELE]
 * [Schedule periodic jobs][INST_JOBS]
