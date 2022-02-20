@@ -38,7 +38,7 @@ logger->add_exception(
                       )->insert(
                         NEW /usi/cl_bal_dc_html(
                           i_html_document  = `<html><head/><body><p>Test</p></body><//html>`
-                          i_document_title = new /usi/cl_bal_tc_literal_c40( `Document title` )
+                          i_document_title = NEW /usi/cl_bal_tc_literal_c40( `Document title` )
                         )
                       )
   i_message_context = VALUE #( tabname = 'T000'
