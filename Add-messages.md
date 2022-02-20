@@ -1,3 +1,8 @@
+<!-- Links used on this page (Declaration) -->
+[CUST_LGLV_MAIN]: ./Log-Levels
+
+
+
 The log writer offers three methods, that will append a message to the log:
 * add_exception
 * add_free_text
@@ -49,8 +54,8 @@ logger->add_exception(
 # Important parameters
 | Parameter | Description | Suitable Values | Default |
 | --------- | ----------- | --------------- | ------- |
-| i_problem_class | Message severity | Enum-class /USI/CL_BAL_ENUM_PROBLEM_CLASS | Other (Lowest) |
-| i_log_previous  | For exceptions only. ABAP_TRUE will (recursively) create log messages for attribute previous. | ABAP_TRUE, ABAP_FALSE | ABAP_TRUE |
+| i_problem_class | Message severity<br/><br/>Correlates with the [log level][CUST_LGLV_MAIN] and will be used control the detail level of the log. If the severity is not high enough, the message will be ignored. | Enum-class /USI/CL_BAL_ENUM_PROBLEM_CLASS | Other (Lowest) |
+| i_log_previous  | For exceptions only. ABAP_TRUE will (recursively) create log messages for attribute previous.<br/><br/>Data container(s) passed with i_details will be attached to the message of the passed exception.<br/><br/>If any exception has public instance attributes, which are data containers, they will be automatically attached to the message of the respective exception. | ABAP_TRUE, ABAP_FALSE | ABAP_TRUE |
 | i_details       | Accepts data containers or data container collections. | Every class implementing /USI/IF_BAL_MESSAGE_DETAILS.<br /><br />They are all named /USI/CL_BAL_DC_* (DC stands for data container). | _None_ |
 
 **NOTE**: If i_log_previous is set to ABAP_TRUE and i_details is supplied, the data container(s) of i_details will only be added to the passed exception, but **NOT** to the previous exceptions. Duplicating the data containers would not be useful and as they were passed along with the main exception, they "belong" to it.
