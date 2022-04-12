@@ -1,5 +1,5 @@
 <!-- Links used on this page (Declaration) -->
-[FIRST_VERSION]:  ../../releases/tag/v1.0.0
+[FIRST_VERSION]: ../releases/tag/v1.0.0
 
 <!-- Images used on this page (Declaration) -->
 [SLG1]: https://github.com/SchwarzIT/sap-usi-logging-api/blob/media/Screenshot_SLG1_Showcase_Data_Containers.png "Showcase Data Containers"
