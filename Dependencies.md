@@ -12,3 +12,10 @@ The logging API is using the following components.
 | [USI Exception][DEP_CX]   | [v1.0.0][DEP_CX_V1.0.0] or higher | The exception classes of the logging API are inheriting from /USI/CX_EXCEPTION.<br />The data container interface (/USI/IF_BAL_DATA_CONTAINER) wraps the interface /USI/IF_EXCEPTION_DETAILS. |
 
 Please ensure that these components are installed in your system before importing the logging API.
+
+# How to pick the right version
+## Latest version
+Systems with version 7.31 or higher should always use the latest version (src folder of the repository). That version is backwards compatible with all previous versions.
+
+## Releases
+The linked releases contain the last versions that were still tested on SAP Netweaver 7.0. They should only be used if problems occur while cloning the latest version (src folder) and the system has a version lower than 7.31.
