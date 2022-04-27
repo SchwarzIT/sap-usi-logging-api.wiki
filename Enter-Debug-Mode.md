@@ -15,7 +15,7 @@
 
 The logging API will not throw exceptions (see: [Central Concepts][CONCEPT_ROOT] -> [Exceptions][CONCEPT_EXCEPT]). Instead it offers assertions that can be used to analyze problems (see: [Central Concepts][CONCEPT_ROOT] -> [Assertions][CONCEPT_ASSERT]). Since they are inactive by default, they will do nothing when violated. Instead the code behind a assertion will be executed like the assertion did not exist.
 
-You can change this behaviour in transaction **SAAP** as you like. If you proceed as described, the change will only affect your own user.
+You can change this behaviour in transaction **SAAB** as you like. If you proceed as described, the change will only affect your own user.
 
 ![alt text][SAAB_MAIN]
 
