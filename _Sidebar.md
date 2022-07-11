@@ -13,6 +13,7 @@
 [CUST_LGLV_MAIN]: ./Log-Levels
 [CUST_LGLV_PROD]: ./Product-specific-Log-Level
 [CUST_LGLV_USER]: ./User-specific-Log-Level
+[CUST_LGLV_CLNT]: ./Client-specific-Log-Level
 [CUST_LGLV_DCON]: ./Relevant-Data-Containers
 [CUST_LGLV_RTIM]: ./Retention-Time
 
@@ -68,6 +69,7 @@
 * [Log Levels][CUST_LGLV_MAIN]
   * [Product specific Log Level][CUST_LGLV_PROD]
   * [User specific Log Level][CUST_LGLV_USER]
+  * [Client specific Log Level][CUST_LGLV_CLNT]
   * [Relevant Data containers][CUST_LGLV_DCON]
   * [Retention time][CUST_LGLV_RTIM]
 </details>
