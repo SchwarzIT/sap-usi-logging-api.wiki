@@ -45,7 +45,7 @@ Setting the flag has a negative impact on performance, as every single message i
 # Expiration
 Since an enhanced log level might create a lot of data over time the table maintenance view will enforce an expiration date for each entry.
 
-The maximum validity in days will be determined by calling a BAdI, that is delivered with a default implementation.
+The maximum validity in days will be determined by calling a BAdI, that is shipped with a default implementation.
 
 If needed the default can be overwritten by adding another BAdI implementation (Transaction SE19).
 
