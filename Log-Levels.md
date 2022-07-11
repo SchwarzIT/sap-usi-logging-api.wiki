@@ -1,6 +1,7 @@
 <!-- Links used on this page (Declaration) -->
 [CUST_LGLV_PROD]: ./Product-specific-Log-Level
 [CUST_LGLV_USER]: ./User-specific-Log-Level
+[CUST_LGLV_CLNT]: ./Client-specific-Log-Level
 
 
 Log levels control the behavior of the log writer at runtime.
@@ -23,4 +24,5 @@ The logging API knows different types of Log Levels:
 | ---------------------------------- | ---------------- | --------------------------------------------------------------------------------------------- |
 | [Product specific][CUST_LGLV_PROD] | /USI/BAL_LV_LOBJ | Customized by the developer. Defines the bare minimum that needs to be logged no matter what. |
 | [User specific][CUST_LGLV_USER]    | /USI/BAL_LV_USER | Current setting (maintained directly in production).                                          |
+| [Client specific][CUST_LGLV_CLNT]  | /USI/BAL_LV_CLNT | Current setting (maintained directly in production).                                          |
 | Effective                          | N/A              | Combination of previous Log Levels at runtime. The highest Log Level always "wins".           |
