@@ -2,3 +2,40 @@
 [CUST_GENE_INFO]: ./General-Information
 [CUST_LGLV_PROD]: ./Product-specific-Log-Level
 
+
+
+
+Table name:     /USI/BAL_LV_CLNT<br />
+Maintained via: SM30
+
+If the [Product specific Log Level][CUST_LGLV_PROD] does not produce a log, that is verbose enough to analyze an issue, it can be overwritten as a current setting.
+
+You can change these settings directly in the productive system.
+
+# Structure
+The structure of all customizing tables has been documented in a unified format. 
+
+[General Information][CUST_GENE_INFO] explains how this documentation is to be read.
+
+| Fieldname  | Fieldtype | Filter-Priority | Description                                                                                        |
+| ---------- | --------- | --------------- | -------------------------------------------------------------------------------------------------- |
+| MANDT      | `Key`     |                 | Client                                                                                             |
+| LOG_OBJECT | `Filter`  | 1               | Log object                                                                                         |
+| SUB_OBJECT | `Filter`  | 2               | Sub object                                                                                         |
+| ENDDA      | `Key`     |                 | Expiration date of the entry. Only entries having an ENDDA LE SY-DATUM will be considered.         |
+| LOG_LEVEL  | `Data`    |                 | Assigned Log-Level                                                                                 |
+| AUTO_SAVE  | `Data`    |                 | ABAP_TRUE: Overwrite AUTO_SAVE_PACKAGE_SIZE with 1 ([Product specific Log Level][CUST_LGLV_PROD])  |
+
+# Defaults
+If no suitable customizing can be found, the following default values will be applied.
+| Fieldname | Default                                                                                |
+| --------- | -------------------------------------------------------------------------------------- |
+| LOG_LEVEL | 0 (Log completely deactivated)                                                         |
+| AUTO_SAVE | ABAP_FALSE: Keep AUTO_SAVE_PACKAGE_SIZE ([Product specific Log Level][CUST_LGLV_PROD]) |
+
+# Auto-Save
+Setting the auto-save flag saves all messages directly.
+
+This is particularly useful if an application fails to call the save method, for example, due to dumps or infinite loops over multiple modularization units. Setting the auto-save flag can be very helpful in narrowing down the possible causes of the problem.
+
+Setting the flag has a negative impact on performance, as every single message is directly written to the database.
