@@ -1,7 +1,7 @@
 <!-- Links used on this page (Declaration) -->
 [CUST_GENE_INFO]: ./General-Information
 [CUST_LGLV_PROD]: ./Product-specific-Log-Level
-
+[CUST_LGLV_CLNT]: ./Client-specific-Log-Level
 
 
 
@@ -9,6 +9,8 @@ Table name:     /USI/BAL_LV_USER<br />
 Maintained via: SM30
 
 If the [Product specific Log Level][CUST_LGLV_PROD] does not produce a log, that is verbose enough to analyze an issue, it can be overwritten as a current setting.
+
+The setting will affect exactly one user. If you need to increase the log level for an entrie client (e.g. during a hypercare phase) the [Client specific Log Level][CUST_LGLV_CLNT] would be the appropriate solution.
 
 You can change these settings directly in the productive system.
 
