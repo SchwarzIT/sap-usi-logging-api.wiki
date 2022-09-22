@@ -27,6 +27,6 @@ When evaluating the customizing entries, the following priorities apply:
 
 # Defaults
 If no suitable customizing can be found, the following default values will be applied.
-| Fieldname    | Default            |
-| ------------ | ------------------ |
-| MAPPER_CLASS | /USI/CL_BAL_EM_OTR |
+| Fieldname    | Default             |
+| ------------ | ------------------- |
+| MAPPER_CLASS | /USI/CL_BAL_EM_BASE |
