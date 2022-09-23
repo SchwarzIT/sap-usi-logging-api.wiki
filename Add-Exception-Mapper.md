@@ -1,5 +1,6 @@
 <!-- Links used on this page (Declaration) -->
-[EXCEPTION_API]:  https://github.com/SchwarzIT/sap-usi-exception/wiki/How-to-use-the-text-getter
+[CX_API_USE]:     https://github.com/SchwarzIT/sap-usi-exception/wiki/How-to-use-the-text-getter
+[CX_API_ENHANCE]: https://github.com/SchwarzIT/sap-usi-exception/wiki/How-to-extend-the-text-getter
 [CUST_ROOT]:      ./Customizing
 [CUST_CX_MAPPER]: ./Exception-Mappers
 
@@ -15,10 +16,10 @@ Chances are you will never need your own exception mapper.
 You would only need one, if you had an exception class, that contained additional data (such as e.g. an internal table), that is **NOT** encapsulated in a data container. Before writing a custom mapper for that, I would rather recommend, to encapsulate the additional data in a data container and to use the standard mapper, as this is more straigthforward.
 
 # Method GET_T100_MESSAGE
-All implementations should delegate the call to the [text getter of the Exception API][EXCEPTION_API].
+All implementations should delegate the call to the [text getter of the Exception API][CX_API_USE].
 
 If the text getter should not work, as expected a new plugin class for the text getter might be needed.
-Please refer to the linked documentation to find out, how to create it.
+Please refer to the [documentation][CX_API_ENHANCE] to find out, how to create it.
 
 The interface method exists "for historic reasons", as the text extraction was originally "invented" for the logging API before it was moved to the exception API. As the interface had already been rolled out and custom implementations of that interface might exist, deleting the method declaration was no longer feasible.
 
