@@ -3,7 +3,7 @@
 [CUST_LGLV_MAIN]: ./Log-Levels
 [CUST_LGLV_PROD]: ./Product-specific-Log-Level
 [CUST_LGLV_USER]: ./User-specific-Log-Level
-
+[CUST_LGLV_CLNT]: ./Client-specific-Log-Level
 
 
 Messages should only be sent by the main method that controls the processing.
@@ -31,15 +31,27 @@ METHOD some_bad_method.
   [...]
 ENDMETHOD.
 ```
-As the message statement would stop PAI-processing, method handle_use_case( ) would not reach its regular end and the log would not be saved.
+As the message statement would stop PAI-processing, method ``handle_use_case( )`` would not reach its regular end and the log would not be saved.
 
 This would leave you with "some random error" message, but without a log.
 
-**HINT**: If you should ever screw this up, check the auto-save-feature. It could be very helpful in tracking down the responsible code location. There are two ways to activate the feature:
-* Permanently: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Product specific Log Level][CUST_LGLV_PROD]
-* Temporarily: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [User specific Log Level][CUST_LGLV_USER]
+## Troubleshooting Hint #1: Auto-Save
+If something should ever break the logging, the auto-save-feature might help analyzing the issue. If the package size is set to 1, the API will immediately save every message passed to the log writer. 
 
-**HINT 2**: If you have to call legacy code or external APIs, that might send messages, you could encapsulate the call in a function module. If said function module has an exception 'ERROR_MESSAGE' will result in SY-SUBRC being <> 0. You can obtain the message text from the SY-MSG*-Fields in that case.
+The malicious statement will most likely be somewhere behind the code position, that created the last log message.
+
+There are three ways to activate the feature:
+
+| Activation type               | Link to documentation                                                                                    |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Permanently / Transportable   | [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Product specific Log Level][CUST_LGLV_PROD] |
+| Temporarily / Current Setting | [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [User specific Log Level][CUST_LGLV_USER]    |
+| Temporarily / Current Setting | [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Client specific Log Level][CUST_LGLV_CLNT]  |
+
+The recommendation is to use [User specific Log Level][CUST_LGLV_USER] with package size 1 and log level 6 (Everything).
+
+## Troubleshooting Hint #2: Encapsulate what you cannot control
+If you have to call legacy code or external APIs, that might send messages, you could encapsulate the call in a function module. If said function module has an exception 'ERROR_MESSAGE' will result in SY-SUBRC being <> 0. You can obtain the message text from the SY-MSG*-Fields in that case.
 
 # A better way
 The following code avoids this issue by using object oriented exceptions.
