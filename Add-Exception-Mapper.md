@@ -1,5 +1,5 @@
 <!-- Links used on this page (Declaration) -->
-[EXCEPTION_API]:  https://github.com/SchwarzIT/sap-usi-exception#exception-text-getter
+[EXCEPTION_API]:  https://github.com/SchwarzIT/sap-usi-exception/wiki/How-to-use-the-text-getter
 [CUST_ROOT]:      ./Customizing
 [CUST_CX_MAPPER]: ./Exception-Mappers
 
