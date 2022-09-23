@@ -26,13 +26,13 @@ The interface method exists "for historic reasons", as the text extraction was o
 # Method GET_DATA_CONTAINERS
 Extracts additional data from the exception (if found) and returns them as a data container collection (TYPE REF TO /USI/IF_BAL_DATA_CONTAINER_COL).
 
-The API is shipped with the default mapper /USI/CL_BAL_EM_BASE, that will already recognize all public instance attributes of an exception having the following types:
-* TYPE REF TO /USI/IF_BAL_DATA_CONTAINER (Single data container)
-* TYPE REF TO /USI/IF_BAL_DATA_CONTAINER_COL (Data container collection)
+The API is shipped with the default mapper ``/USI/CL_BAL_EM_BASE``, that will already recognize all public instance attributes of an exception having the following types:
+* ``TYPE REF TO /USI/IF_BAL_DATA_CONTAINER`` (Single data container)
+* ``TYPE REF TO /USI/IF_BAL_DATA_CONTAINER_COL`` (Data container collection)
 
 # How to implement an exception mapper
-If you should ever need a custom exception mapper, I would recommend to copy the class /USI/CL_BAL_EM_BASE.
-After that, just enhance the method /USI/IF_BAL_EXCEPTION_MAPPER~GET_DATA_CONTAINERS as needed.
+If you should ever need a custom exception mapper, I would recommend to copy the class ``/USI/CL_BAL_EM_BASE``.
+After that, just enhance the method ``/USI/IF_BAL_EXCEPTION_MAPPER~GET_DATA_CONTAINERS`` as needed.
 
 # Integration
 Once created a new mapper has to be maintained in the customizing (see: [Customizing][CUST_ROOT] -> [Exception Mappers][CUST_CX_MAPPER]).
