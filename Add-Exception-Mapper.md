@@ -24,7 +24,7 @@ Please refer to the [documentation][CX_API_ENHANCE] to find out, how to create i
 The interface method exists "for historic reasons", as the text extraction was originally "invented" for the logging API before it was moved to the exception API. As the interface had already been rolled out and custom implementations of that interface might exist, deleting the method declaration was no longer feasible.
 
 # Method GET_DATA_CONTAINERS
-Extracts additional data from the exception (if found) and returns them as a data container collection (TYPE REF TO /USI/IF_BAL_DATA_CONTAINER_COL).
+Extracts additional data from the exception (if found) and returns them as a data container collection (``TYPE REF TO /USI/IF_BAL_DATA_CONTAINER_COL``).
 
 The API is shipped with the default mapper ``/USI/CL_BAL_EM_BASE``, that will already recognize all public instance attributes of an exception having the following types:
 * ``TYPE REF TO /USI/IF_BAL_DATA_CONTAINER`` (Single data container)
