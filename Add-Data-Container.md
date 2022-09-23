@@ -30,10 +30,10 @@ All data containers need to implement the interface /USI/IF_BAL_DATA_CONTAINER o
 ## /USI/IF_BAL_DATA_CONTAINER
 ### IS_MULTIPLE_USE_ALLOWED
 Different types of containers may have differnt cardinalities:
+* [0-1] e.g. source code position of an exception   
+* [0-n] e.g. internal tables
 
-[0-1] e.g. source code position of an exception
-[0-n] e.g. internal tables
-This method has to return ABAP_TRUE for cardinality [0-n] and ABAP_FALSE for [0-1].
+This method has to return ``ABAP_TRUE`` for cardinality [0-n] and ``ABAP_FALSE`` for [0-1].
 
 ### GET_CLASSNAME
 Has to return the exact classname of the implementing class.
@@ -55,6 +55,8 @@ Currently two text containers are shipped with the API:
   * Dynamic reference to a text symbol
   * Text will be read when displaying data in SLG1
   * Implements a fallback strategy for missing translations and will display the text in the most reasonable language (As per system customizing)
+    * Fallback #1: Fallback languages defined in T002C-LAKETT. Up to two fallback languages are supported by this fallback mechanism.
+    * Fallback #2: General language priority defined in table T778L.
 
 ```ABAP
 " Example: how to integrate translatable text containers into a data container
@@ -143,7 +145,7 @@ METHOD /usi/if_bal_data_container~deserialize.
         RESULT container_data = container_data.
     CATCH cx_transformation_error INTO transformation_error.
       " ALWAYS (!!!) catch transformation errors!
-      " This will avoid short dumps in SLG1, if something is wrong with your XML conversion.
+      " This will avoid short dumps in SLG1, if something is wrong with the XML conversion.
       RAISE EXCEPTION TYPE /usi/cx_bal_type_mismatch
         EXPORTING
           textid   = /usi/cx_bal_type_mismatch=>/usi/cx_bal_type_mismatch
@@ -176,7 +178,7 @@ METHOD /usi/if_bal_data_container~deserialize.
                serialized_container_title = serialized_container_title.
     CATCH cx_transformation_error INTO exception.
       " ALWAYS (!!!) catch transformation errors!
-      " This will avoid short dumps in SLG1, if something is wrong with your XML conversion.
+      " This will avoid short dumps in SLG1, if something is wrong with the XML conversion.
       RAISE EXCEPTION TYPE /usi/cx_bal_type_mismatch
         EXPORTING
           textid   = /usi/cx_bal_type_mismatch=>/usi/cx_bal_type_mismatch
