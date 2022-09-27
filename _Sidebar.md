@@ -39,6 +39,10 @@
 [GET_STARTED_SAVE]: ./Save-the-log
 [GET_STARTED_FREE]: ./Destroy-the-log
 
+[PI_MAIN]:    ./Important-plugin-classes
+[PI_DC_MAIN]: ./Data-Containers
+[PI_TC_MAIN]: ./Text-Containers
+
 [TRBL_SHTG_MAIN]: Troubleshooting
 [TRBL_SHTG_NFND]: ./Log-cannot-be-found
 [TRBL_SHTG_DEBU]: ./Enter-Debug-Mode
@@ -93,6 +97,9 @@
   * [Add messages][GET_STARTED_ADDM]
   * [Save the log][GET_STARTED_SAVE]
   * [Destroy the log][GET_STARTED_FREE]
+* [Important plugin classes][PI_MAIN]
+  * [Data Containers][PI_DC_MAIN]
+  * [Text Containers][PI_TC_MAIN]
 * [Best Practices][BEST_PRAC_MAIN]
   * [Leave private components alone][BEST_PRAC_PRIV]
   * [Log based on use cases][BEST_PRAC_USEC]
