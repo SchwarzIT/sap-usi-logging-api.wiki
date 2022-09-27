@@ -11,4 +11,6 @@ There are different groups of data containers:
 | Navigation Containers | These containers do not render any output but just navigate somewhere (e.g. to source code positions). |
 
 The API is shipped with a couple of useful data containers.  
+**Hint:** All data container classnames start with "/USI/CL_BAL_DC_" (DC = Data Container). That should make it pretty easy to find them using autocomplete.
+
 If needed, additional data containers can be added, as described [here][ENHO_DCON].
