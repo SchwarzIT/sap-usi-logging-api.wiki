@@ -39,6 +39,7 @@ Details: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Relevant D
 | /USI/CL_BAL_DC_CALLSTACK       |            |            | 6             |
 | /USI/CL_BAL_DC_HTML            |            |            | 6             |
 | /USI/CL_BAL_DC_ITAB            |            |            | 6             |
+| /USI/CL_BAL_DC_XML             |            |            | 6             |
 
 # /USI/BAL_LV_RTIM
 Details: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Retention time][CUST_LGLV_RTIM]
