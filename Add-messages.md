@@ -20,6 +20,8 @@ logger->add_free_text( `Some free text` ).
 logger->add_message( i_message_class      = '38'
                      i_message_number     = '000'
                      i_message_variable_1 = 'A short test message' ).
+
+logger->add_message_from_sy_fields( ).
 ```
 
 # Complex call
