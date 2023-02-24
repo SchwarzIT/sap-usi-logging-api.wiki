@@ -4,7 +4,7 @@
 
 
 
-The solution specific abbreviation for the API is "BAL" (Basis application log).  
+The product specific abbreviation for the API is "BAL" (Basis application log).  
 It has to be used in every object name to indicate that the object belongs to the API.
 
 The names of all development objects should follow the pattern "/USI/BAL_&lt;meaningful name&gt;".  
