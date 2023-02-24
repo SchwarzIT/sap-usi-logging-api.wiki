@@ -14,7 +14,7 @@ Logging error situations instead of debugging them can:
 * speed up the processing of tickets
 * aid in analyzing bugs that are hard to debug
 
-The solution is:
+The component is:
 * based on SAPs application log (Transaction SLG1)
 * easy to use
 * well documentend
@@ -24,6 +24,6 @@ The solution is:
   * Release [v1.0.0][FIRST_VERSION] was compatible with 7.0 (SAP_BASIS 700 SP 27)
   * subsequent releases will be tested on 7.31
 
-The solution enhances the capabilities of the SAP standard by so-called data containers, that can be used to attach virtually any type of data to log messages making them even more valuable. A variety of data containers for common use cases already exists, but new containers can easily be added whenever needed. The screenshot below shows how seamlessly they are integrated into the SAP standard. Messages with data containers have a detail button that opens a popup and the data can be accessed directly from SLG1.
+The component enhances the capabilities of the SAP standard by so-called data containers, that can be used to attach virtually any type of data to log messages making them even more valuable. A variety of data containers for common use cases already exists, but new containers can easily be added whenever needed. The screenshot below shows how seamlessly they are integrated into the SAP standard. Messages with data containers have a detail button that opens a popup and the data can be accessed directly from SLG1.
 
 ![alt text][SLG1]
