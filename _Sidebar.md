@@ -1,7 +1,7 @@
 <!-- Links used on this page (Declaration) -->
 [HOME]: ./Home
 
-[INST_SETU]: ./System-Setup
+[HOW_TO_PULL]: https://github.com/SchwarzIT/sap-usi/blob/main/docs/how_to_pull.md
 [INST_DEPE]: ./Dependencies
 [INST_DELE]: ./Integrate-deletion-logic
 [INST_SLG0]: ./Create-Log-Objects
@@ -58,7 +58,7 @@
 
 <details><summary>[[Installation Guide|Installation-Guide]]</summary>
 
-* [System Setup][INST_SETU]
+* [General Information][HOW_TO_PULL]
 * [Dependencies][INST_DEPE]
 * [Integrate deletion logic][INST_DELE]
 * [Create Log Objects][INST_SLG0]
