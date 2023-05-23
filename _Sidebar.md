@@ -58,7 +58,7 @@
 
 <details><summary>[[Installation Guide|Installation-Guide]]</summary>
 
-* [General Information][HOW_TO_PULL]
+* [How to pull our repositories][HOW_TO_PULL]
 * [Dependencies][INST_DEPE]
 * [Integrate deletion logic][INST_DELE]
 * [Create Log Objects][INST_SLG0]
