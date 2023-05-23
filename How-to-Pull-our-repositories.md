@@ -2,11 +2,10 @@
 [ABAP_GIT]:       https://docs.abapgit.org/
 
 
-# How to pull our repositories
-## Needed tools
+# Needed tools
 You will need [abapGit][ABAP_GIT] to install our software on your system.
 
-## Package structure
+# Package structure
 Since we are developing in our own namespace, all object names start with ```/USI/```. 
 The latest version of abapGit handles namespaces automatically, so that no manual steps are required anymore.
 
