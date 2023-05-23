@@ -1,7 +1,7 @@
 <!-- Links used on this page (Declaration) -->
 [HOME]: ./Home
 
-[HOW_TO_PULL]: https://github.com/SchwarzIT/sap-usi/blob/main/docs/how_to_pull.md
+[HOW_TO_PULL]: ./How-to-pull-our-repositories
 [INST_DEPE]: ./Dependencies
 [INST_DELE]: ./Integrate-deletion-logic
 [INST_SLG0]: ./Create-Log-Objects
