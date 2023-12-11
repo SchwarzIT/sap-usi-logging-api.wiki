@@ -25,7 +25,7 @@ METHOD bad_method.
 ENDMETHOD.
 ```
 
-The issue does not only occur for ``CALL SCREEN`` but for every statement, that would display another screen. Displaying an internal table using CL_SALV_TABLE would have the same effect.
+The issue does not only occur for ``CALL SCREEN`` but for every statement, that would display another screen. Displaying an internal table using ``CL_SALV_TABLE`` would have the same effect.
 
 # Better solution
 ```ABAP
