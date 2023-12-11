@@ -28,6 +28,7 @@
 [BEST_PRAC_MESS]: ./Avoid-messages-in-business-logic
 [BEST_PRAC_LWYR]: ./Log-exceptions-where-you-raise-them
 [BEST_PRAC_OTBD]: ./Only-log-temporary-errors-by-default
+[BEST_PRAC_SBNS]: ./Save-before-next-screen
 
 [GET_STARTED_MAIN]: ./Getting-started
 [GET_STARTED_DEMO]: ./Demo-Reports
@@ -106,6 +107,7 @@
   * [Only log temporary errors by default][BEST_PRAC_OTBD]
   * [Avoid messages in business logic][BEST_PRAC_MESS]
   * [Log exceptions where you raise them][BEST_PRAC_LWYR]
+  * [Save before next screen][BEST_PRAC_SBNS]
 * [Troubleshooting][TRBL_SHTG_MAIN]
   * [Log cannot be found][TRBL_SHTG_NFND]
   * [Enter Debug Mode][TRBL_SHTG_DEBU]
