@@ -23,7 +23,7 @@ The structure of all customizing tables has been documented in a unified format.
 | ---------- | --------- | --------------- | -------------------------------------------------------------------------------------------------- |
 | MANDT      | `Key`     |                 | Client                                                                                             |
 | UNAME      | `Key`     |                 | User affected by the issue to analyze                                                              |
-| ENDDA      | `Key`     |                 | Expiration date of the entry. Only entries having an ENDDA LE SY-DATUM will be considered.         |
+| ENDDA      | `Key`     |                 | Expiration date of the entry. Only entries having an ENDDA >= SY-DATUM will be considered.         |
 | LOG_OBJECT | `Filter`  | 1               | Log object                                                                                         |
 | SUB_OBJECT | `Filter`  | 2               | Sub object                                                                                         |
 | LOG_LEVEL  | `Data`    |                 | Assigned Log-Level                                                                                 |
