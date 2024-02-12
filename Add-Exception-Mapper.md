@@ -3,7 +3,7 @@
 [CX_API_ENHANCE]: https://github.com/SchwarzIT/sap-usi-exception/wiki/How-to-extend-the-text-getter
 [CUST_ROOT]:      ./Customizing
 [CUST_CX_MAPPER]: ./Exception-Mappers
-
+[ENHO_DCON]: ./Add-Data-Container
 
 
 
@@ -13,7 +13,15 @@ They are based on the interface **/USI/IF_BAL_EXCEPTION_MAPPER**, that offers tw
 # When to implement
 Chances are you will never need your own exception mapper.
 
-You would only need one, if you had an exception class, that contained additional data (such as e.g. an internal table), that is **NOT** encapsulated in a data container. Before writing a custom mapper for that, I would rather recommend, to encapsulate the additional data in a data container and to use the standard mapper, as this is more straigthforward.
+You would only need one, if you had an exception class, that contained additional data (such as e.g. an internal table), that is **NOT** encapsulated in a data container. 
+
+Before writing a custom exception mapper, you should consider the following procedure, since this is more straigthforward:
+* Encapsulate the additional data in a [data container][ENHO_DCON].
+  * Check for an existing data container before implementing your own - they all implement interface ``/USI/IF_BAL_DATA_CONTAINER``.
+  * If you can't find a suitable data container, feel free to start a discussion about that.
+* Add a public read-only attribute ``TYPE REF TO /USI/IF_BAL_MESSAGE_DETAILS`` to your exception class (Name does not matter).
+
+This allows you to attach a single data container (Interface ``/USI/IF_BAL_DATA_CONTAINER``) or a collection of data containers (Interface ``/USI/IF_BAL_DATA_CONTAINER_COL`` / Class ``/USI/CL_BAL_DC_COLLECTION``) to your exception. The logger will recognize and log them them automatically.
 
 # Method GET_T100_MESSAGE
 All implementations should delegate the call to the [text getter of the Exception API][CX_API_USE].
