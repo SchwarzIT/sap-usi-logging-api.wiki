@@ -4,8 +4,9 @@
 [CUST_LGLV_CLNT]: ./Client-specific-Log-Level
 
 
-Log levels are a custom construct, that strongly correlates with the "Problem Classes" used by SAPs standard logging API to express the severity of a log message. They are defined in Customizing and act as a filter: if a passed message is important enough, it will be logged, otherwise it will be ignored.
+Log levels are a custom construct, that strongly correlates with the "Problem Classes" used by SAPs standard logging API to express the severity of a log message. They are defined in the customizing and act as a filter: if a passed message is important enough, it will be logged, otherwise it will be ignored.
 
+# Correlation between problem classes and log levels
 | Log Level | Corresponding Problem Class   | Logged Problem Classes  | Description                                                                 |
 | --------- | ----------------------------- | ----------------------- | --------------------------------------------------------------------------- |
 | 0         | N/A                           | NONE                    | Log is completely deactivated.                                              |
