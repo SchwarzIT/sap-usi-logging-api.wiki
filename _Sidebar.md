@@ -57,18 +57,15 @@
 <!-- Navigation structure -->
 [HOME][HOME]
 
-<details><summary>[[Installation Guide|Installation-Guide]]</summary>
-
+[[Installation Guide|Installation-Guide]]
 * [How to pull our repositories][HOW_TO_PULL]
 * [Dependencies][INST_DEPE]
 * [Integrate deletion logic][INST_DELE]
 * [Create Log Objects][INST_SLG0]
 * [Schedule periodic jobs][INST_JOBS]
 * [Maintain Basic Customizing][INST_CUST]
-</details>
 
-<details><summary>[[Customizing|Customizing]]</summary>
-
+[[Customizing|Customizing]]
 * [General Information][CUST_GENE_INFO]
 * [Exception Mappers][CUST_CX_MAPPER]
 * [Log Levels][CUST_LGLV_MAIN]
@@ -77,18 +74,14 @@
   * [Client specific Log Level][CUST_LGLV_CLNT]
   * [Relevant Data containers][CUST_LGLV_DCON]
   * [Retention time][CUST_LGLV_RTIM]
-</details>
 
-<details><summary>[[Central Concepts|Central-Concepts]]</summary>
-
+[[Central Concepts|Central-Concepts]]
 * [One Log][CONCEPT_ONELOG]
 * [Loggers have owners][CONCEPT_OWNRSP]
 * [Exceptions][CONCEPT_EXCEPT]
 * [Assertions][CONCEPT_ASSERT]
-</details>
 
-<details><summary>[[Functional Documentation|Functional-Documentation]]</summary>
-
+[[Functional Documentation|Functional-Documentation]]
 * [Getting started][GET_STARTED_MAIN]
   * [Demo Reports][GET_STARTED_DEMO]
   * [Project specific customizing][GET_STARTED_CUST]
@@ -114,9 +107,6 @@
 * [Enhancements][ENHO_MAIN]
   * [Add Data Container][ENHO_DCON]
   * [Add Exception Mapper][ENHO_CXMP]
-</details>
 
-<details><summary>[[Technical Documentation|Technical-Documentation]]</summary>
-
+[[Technical Documentation|Technical-Documentation]]
 * [Naming conventions][NAMING]
-</details>
