@@ -3,6 +3,7 @@
 [CUST_LGLV_MAIN]: ./Log-Levels
 [CUST_LGLV_PROD]: ./Product-specific-Log-Level
 [CUST_LGLV_USER]: ./User-specific-Log-Level
+[CUST_LGLV_CLNT]: ./Client-specific-Log-Level
 
 [CONCEPT_ROOT]:   ./Central-Concepts
 [CONCEPT_ONELOG]: ./One-Log
@@ -39,4 +40,5 @@ If you cannot find your log check the troubleshooting guide (see: ([Troubleshoot
 
 You might also want to check the log levels for both: the passed combination and the fallback.
 * [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Product specific Log Level][CUST_LGLV_PROD]
+* [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Client specific Log Level][CUST_LGLV_CLNT]
 * [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [User specific Log Level][CUST_LGLV_USER]
