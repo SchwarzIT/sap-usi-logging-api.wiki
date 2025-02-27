@@ -4,7 +4,7 @@
 
 
 
-The public parts of the logging API, that will be used outside the API **MUST NOT** throw any exceptions. 
+The public parts of the logging API, that are used to write logs **MUST NOT** throw any exceptions. 
 
 Otherwise the using developer would have to catch all the exceptions, that the logging-API might throw, though there is no reasonable way to handle them:
 * logging would obviously not work
