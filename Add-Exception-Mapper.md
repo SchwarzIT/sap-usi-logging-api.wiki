@@ -8,7 +8,7 @@
 
 
 Exception mappers are used to extract the relevant data from an exception while logging it.
-They are based on the interface **/USI/IF_BAL_EXCEPTION_MAPPER**, that offers two methods.
+They are based on the interface ``/USI/IF_BAL_EXCEPTION_MAPPER``, that offers two methods.
 
 # When to implement
 Chances are you will never need your own exception mapper.
