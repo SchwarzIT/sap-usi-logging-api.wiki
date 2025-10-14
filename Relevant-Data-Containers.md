@@ -1,8 +1,8 @@
 <!-- Links used on this page (Declaration) -->
 [CUST_GENE_INFO]: ./General-Information
 
-Table name:     /USI/BAL_LV_DATA<br />
-Maintained via: SM30
+Table name:     ``/USI/BAL_LV_DATA``<br />
+Maintained via: ``SM30``
 
 Some data containers can contain large amounts of data. As you might not want to create such expensive containers, as long as everything is running smoothly, you can filter the containers by log level using table /USI/BAL_LV_DATA.
 
