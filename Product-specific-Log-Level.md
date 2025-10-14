@@ -1,8 +1,8 @@
 <!-- Links used on this page (Declaration) -->
 [CUST_GENE_INFO]: ./General-Information
 
-Table name:     /USI/BAL_LV_LOBJ<br />
-Maintained via: SM30
+Table name:     ``/USI/BAL_LV_LOBJ``<br />
+Maintained via: ``SM30``
 
 The developer may define product-specific default setings for the log writer.
 These settings define the bare minimum, that needs to be logged no matter what.
