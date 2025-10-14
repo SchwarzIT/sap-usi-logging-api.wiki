@@ -5,8 +5,8 @@
 
 
 
-Table name:     /USI/BAL_LV_USER<br />
-Maintained via: SM30
+Table name:     ``/USI/BAL_LV_USER``<br />
+Maintained via: ``SM30``
 
 If the [Product specific Log Level][CUST_LGLV_PROD] does not produce a log, that is verbose enough to analyze an issue, it can be overwritten as a current setting.
 
