@@ -59,7 +59,7 @@ The following table shows which input values would produce which results.
 
 | Input for KEY_1 | Input for FILTER_1 | Input for FILTER_2 | Potential Matches | Result | Comment                                                   |
 | --------------- | ------------------ | ------------------ | ----------------- | ------ | --------------------------------------------------------- |
-| 42              | HELLO              | FOO                | 1, 3, 5           | 1      | A perfect match always "wins".                            |
-| 42              | HELLO              | BAR                | 3, 6              | 6      | 6 wins over 3 because FILTER_2 has the higher priority.   |
+| 42              | HELLO              | FOO                | 1, 3, 5, 7        | 1      | A perfect match always "wins".                            |
+| 42              | HELLO              | BAR                | 3, 6, 7           | 6      | 6 wins over 3 because FILTER_2 has the higher priority.   |
 | 42              | UNKNOWN            | INPUT              | 7                 | 7      | 1 - 6 do not match because of the non-initial fields.     |
 | 12              | UNKNOWN            | INPUT              | N/A               | N/A    | 8 would match, if the input KEY_1 was initial (`Key`-Fields are **NOT** generic) |
