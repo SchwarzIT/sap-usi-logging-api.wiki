@@ -1,8 +1,8 @@
 <!-- Links used on this page (Declaration) -->
 [CUST_GENE_INFO]: ./General-Information
 
-Table name:     /USI/BAL_CX_MAP<br />
-Maintained via: SM30
+Table name:     ``/USI/BAL_CX_MAP``<br />
+Maintained via: ``SM30``
 
 Exception mappers allow to extract the text from an exception and to create data containers for that exception using its instance attributes. You can also use them, to manually create data containers. If these data containers would be created by the API automatically (e.g. the exception source position container), the API will use the container delivered by the exception mapper.
 
