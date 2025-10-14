@@ -4,6 +4,7 @@
 [CUST_ROOT]:      ./Customizing
 [CUST_CX_MAPPER]: ./Exception-Mappers
 [ENHO_DCON]: ./Add-Data-Container
+[DISCUSSION]: ../discussions
 
 
 
@@ -18,7 +19,7 @@ You would only need one, if you had an exception class, that contained additiona
 Before writing a custom exception mapper, you should consider the following procedure, since this is more straigthforward:
 * Encapsulate the additional data in a [data container][ENHO_DCON].
   * Check for an existing data container before implementing your own - they all implement interface ``/USI/IF_BAL_DATA_CONTAINER``.
-  * If you can't find a suitable data container, feel free to start a discussion about that.
+  * If you can't find a suitable data container, feel free to start a [discussion][DISCUSSION] about that.
 * Add a public read-only attribute ``TYPE REF TO /USI/IF_BAL_MESSAGE_DETAILS`` to your exception class (Name does not matter).
 
 This allows you to attach a single data container (Interface ``/USI/IF_BAL_DATA_CONTAINER``) or a collection of data containers (Interface ``/USI/IF_BAL_DATA_CONTAINER_COL`` / Class ``/USI/CL_BAL_DC_COLLECTION``) to your exception. The logger will recognize and log them them automatically.
