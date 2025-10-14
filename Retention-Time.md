@@ -1,8 +1,8 @@
 <!-- Links used on this page (Declaration) -->
 [CUST_GENE_INFO]: ./General-Information
 
-Table name:     /USI/BAL_LV_RTIM<br />
-Maintained via: SM30
+Table name:     ``/USI/BAL_LV_RTIM``<br />
+Maintained via: ``SM30``
 
 The logging API can produce a huge amount of log data, that needs to be deleted as soon, as nobody needs it anymore.
 The SAP Standard deletion report SBAL_DELETE (Transaction SLG2) will delete Logs, as soon, as they are expired.
