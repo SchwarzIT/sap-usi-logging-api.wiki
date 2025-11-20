@@ -35,6 +35,8 @@ Details: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Relevant D
 | ------------------------------ | ---------- | ---------- | ------------- |
 | /USI/CL_BAL_DC_RETCODE_AND_MSG |            |            | 1             |
 | /USI/CL_BAL_DC_SRC_POS_CALLER  |            |            | 1             |
+| /USI/CL_BAL_DC_CHILD_LOG       |            |            | 1             |
+| /USI/CL_BAL_DC_PARENT_LOG      |            |            | 1             |
 | /USI/CL_BAL_DC_SRC_POS_CX      |            |            | 1             |
 | /USI/CL_BAL_DC_CALLSTACK       |            |            | 6             |
 | /USI/CL_BAL_DC_HTML            |            |            | 6             |
