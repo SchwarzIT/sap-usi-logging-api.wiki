@@ -36,7 +36,7 @@ Column ``Multiple Use`` indicates if more than one instance of the respective da
 | /USI/CL_BAL_DC_XML             | Yes          | Manually      | XML document                                          |
 
 ## Navigation Containers
-| Classname                      | Multiple Use | Creation      | Description                                                      |
+| Classname                      | Multiple Use | Creation      | Description / Content                                            |
 | ------------------------------ | ------------ | ------------- | ---------------------------------------------------------------- |
 | /USI/CL_BAL_DC_CHILD_LOG       | No           | Automatically | Link to child log                                                |
 | /USI/CL_BAL_DC_PARENT_LOG      | No           | Automatically | Link to parent log                                               |
