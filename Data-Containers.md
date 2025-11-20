@@ -32,7 +32,7 @@ Column ``Multiple Use`` indicates if more than one instance of the respective da
 | /USI/CL_BAL_DC_ITAB            | Yes          | Manually      | Any table (Standard / Sorted / Hashed).<br/><br/>Supported line types: <ul><li>Structures (DDIC & non-DDIC)</li><li>Elementary types</li><li>Data references, as long as all lines are bound to the same type</li></ul> |
 | /USI/CL_BAL_DC_JSON            | Yes          | Manually      | JSON document                                         |
 | /USI/CL_BAL_DC_RETCODE_AND_MSG | No           | Manually      | Return code & message (e.g. after ``CALL FUNCTION``)  |   
-| /USI/CL_BAL_DC_STRUCTURE       | Yes          | Manually      | Structure                                             |
+| /USI/CL_BAL_DC_STRUCTURE       | Yes          | Manually      | Structure (DDIC or non-DDIC)                          |
 | /USI/CL_BAL_DC_XML             | Yes          | Manually      | XML document                                          |
 
 ## Navigation Containers
