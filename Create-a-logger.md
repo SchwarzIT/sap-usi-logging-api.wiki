@@ -31,7 +31,9 @@ Log object and sub object are defined in transaction **SLG0**.
 Log objects may or may not have subobjects - this is up to the person customizing them. But there is a catch, one needs to know: If a log object has subobjects, using them becomes **MANDATORY**!
 
 # Regular behavior
-The factory is implementing a singleton pattern and will only allow one log writer at a time (see: [Central Concepts][CONCEPT_ROOT] -> [One Log][CONCEPT_ONELOG]). It will keep that one instance until its owner explicitly destroys it. Subsequent calls to the factory will return that singleton instance even if a log writer for a totally different log object was requested.
+The method creates a new log writer instance.
+
+If previously created log writer instances are still active, the latest instance becomes the parent of the new logger. Trace messages will be added to both loggers and their data containers will provide the navigation to the parent and child logs (see: [Central Concepts][CONCEPT_ROOT] -> [One Log][CONCEPT_ONELOG]).
 
 # Error handling
 Passing an invalid combination of log object and subobject will make the factory use a valid fallback instead.
