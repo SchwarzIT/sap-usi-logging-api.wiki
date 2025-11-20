@@ -5,7 +5,7 @@
 
 
 
-This method will return the latest log writer instance created by the factory. This allows us to get an already existing logger anywhere down the call chain without having to pass it from method to method.
+This method will return the latest log writer instance created by the factory. This allows us to get an already existing logger anywhere down the call chain without having to pass it from method to method. This method was provided to make the integration into legacy code easier.
 
 ```ABAP
 DATA(logger) = /usi/cl_bal_factory=>get_instance( )->get_existing_logger( ).
