@@ -1,7 +1,7 @@
 <!-- Links used on this page (Declaration) -->
 [HOME]: ./Home
 
-[HOW_TO_PULL]: ./How-to-pull-our-repositories
+[HOW_TO_PULL]: ./Pull-this-repository
 [INST_DEPE]: ./Dependencies
 [INST_DELE]: ./Integrate-deletion-logic
 [INST_SLG0]: ./Create-Log-Objects
