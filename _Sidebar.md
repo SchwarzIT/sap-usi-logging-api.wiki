@@ -1,8 +1,8 @@
 <!-- Links used on this page (Declaration) -->
 [HOME]: ./Home
 
-[HOW_TO_PULL]: ./Pull-this-repository
 [INST_DEPE]: ./Dependencies
+[PULL_REPO]: ./Pull-this-repository
 [INST_DELE]: ./Integrate-deletion-logic
 [INST_SLG0]: ./Create-Log-Objects
 [INST_JOBS]: ./Schedule-periodic-jobs
@@ -59,7 +59,7 @@
 
 [[Installation Guide|Installation-Guide]]
 * [Dependencies][INST_DEPE]
-* [How to pull our repositories][HOW_TO_PULL]
+* [Pull this repository][PULL_REPO]
 * [Integrate deletion logic][INST_DELE]
 * [Create Log Objects][INST_SLG0]
 * [Schedule periodic jobs][INST_JOBS]
