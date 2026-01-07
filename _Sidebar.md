@@ -58,8 +58,8 @@
 [HOME][HOME]
 
 [[Installation Guide|Installation-Guide]]
-* [How to pull our repositories][HOW_TO_PULL]
 * [Dependencies][INST_DEPE]
+* [How to pull our repositories][HOW_TO_PULL]
 * [Integrate deletion logic][INST_DELE]
 * [Create Log Objects][INST_SLG0]
 * [Schedule periodic jobs][INST_JOBS]
