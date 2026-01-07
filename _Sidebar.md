@@ -58,7 +58,7 @@
 [HOME][HOME]
 
 [[Installation Guide|Installation-Guide]]
-* [Dependencies][INST_DEPE]
+* [Install Dependencies][INST_DEPE]
 * [How to pull our repositories][HOW_TO_PULL]
 * [Integrate deletion logic][INST_DELE]
 * [Create Log Objects][INST_SLG0]
