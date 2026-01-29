@@ -33,7 +33,15 @@ Log objects may or may not have subobjects - this is up to the person customizin
 # Regular behavior
 The method creates a new log writer instance.
 
-If previously created log writer instances are still active, the latest instance becomes the parent of the new logger. Trace messages will be added to both loggers and their data containers will provide the navigation to the parent and child logs (see: [Central Concepts][CONCEPT_ROOT] -> [One Log][CONCEPT_ONELOG]).
+If previously created log writer instances are still active, the latest instance becomes the parent of the new logger. The settings of the child logger might be partly inherited from the parent logger.
+| Setting | Behavior |
+| ------- | -------- |
+| Auto save package size| Taken from parent, if:<br /><ul><li>not zero (0 = deactivated)</li><li>Smaller value than from child logger customizing</li></ul> |
+| Log Level | Highest log level (parent/child) wins. |
+| Retention time in days | Highest value (parent/child) wins. |
+| No early deletion | True, if parent or child do not allow an early deletion. |
+
+Trace messages will be added to both loggers and their data containers will provide the navigation to the parent and child logs (see: [Central Concepts][CONCEPT_ROOT] -> [One Log][CONCEPT_ONELOG]).
 
 # Error handling
 Passing an invalid combination of log object and subobject will make the factory use a valid fallback instead.
