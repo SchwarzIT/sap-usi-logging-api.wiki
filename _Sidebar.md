@@ -16,6 +16,7 @@
 [CUST_LGLV_CLNT]: ./Client-specific-Log-Level
 [CUST_LGLV_DCON]: ./Relevant-Data-Containers
 [CUST_LGLV_RTIM]: ./Retention-Time
+[CUST_SLOG_BEHA]: ./Sub-log-behavior
 
 [CONCEPT_ONELOG]: ./One-Log
 [CONCEPT_OWNRSP]: ./Loggers-have-owners
@@ -74,6 +75,7 @@
   * [Client specific Log Level][CUST_LGLV_CLNT]
   * [Relevant Data containers][CUST_LGLV_DCON]
   * [Retention time][CUST_LGLV_RTIM]
+* [Sub log behavior][CUST_SLOG_BEHA]
 
 [[Central Concepts|Central-Concepts]]
 * [One Log][CONCEPT_ONELOG]
