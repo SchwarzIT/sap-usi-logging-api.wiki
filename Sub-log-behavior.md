@@ -1,9 +1,17 @@
 <!-- Links used on this page (Declaration) -->
 [CUST_GENE_INFO]: ./General-Information
+[ONE_LOG]:        ./One-Log
 
 Table name:     ``/USI/BAL_SL_BEHA``<br />
 Maintained via: ``SM30``
 
+Generally, the API prevents log fragmentation to simplify support. The underlying concept is explained [here][ONE_LOG].
+
+Log fragmentation can be prevented in different ways:
+- Reuse: A log writer, once created, can be reused everywhere so that all API consumers write to the same log.
+- Linking: Each consumer creates its own log writer, and the logs are linked via trace messages that allow navigation between them.
+
+The desired behavior can be configured in this table.
 
 # Structure
 The structure of all customizing tables has been documented in a unified format. 
