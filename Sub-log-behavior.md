@@ -1,5 +1,10 @@
 <!-- Links used on this page (Declaration) -->
+[CUST_ROOT]:        ./Customizing
 [CUST_GENE_INFO]:   ./General-Information
+[CUST_LGLV_MAIN]:   ./Log-Levels
+[CUST_LGLV_DCON]:   ./Relevant-Data-Containers
+[INST_ROOT]:        ./Installation-Guide
+[INST_CUST]:        ./Maintain-Basic-Customizing#usibal_lv_data
 [CONCEPT_ONELOG]:   ./One-Log
 [GET_STARTED_CREA]: ./Create-a-logger
 
@@ -36,6 +41,14 @@ Currently four different behaviors are available.
 | 3               | Reuse existing logger, if Log Object & Subobject match | No logger existed before or the previously created logger has a different combination of Log-Object and Subobject |
 | 6               | Reuse existing logger, if Log Object matches           | No logger existed before or the previously created logger has a different Log-Object |
 | 9               | Reuse existing logger                                  | No logger existed before |
+
+# Dependencies
+Linking logs via trace messages will only work, if the data containers ``/USI/CL_BAL_DC_PARENT_LOG`` and ``/USI/CL_BAL_DC_CHILD_LOG`` are relevant on log level 1!
+
+A description of that customizing can be found here: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Relevant Data containers][CUST_LGLV_DCON]
+
+The recommended settings can be taken from the installation guide.
+[Installation Guide][INST_ROOT] -> [Maintain Basic Customizing][INST_CUST]
 
 # Defaults
 If no suitable customizing can be found, the following default values will be applied.
