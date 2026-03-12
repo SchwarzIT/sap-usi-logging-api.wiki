@@ -13,7 +13,7 @@
 
 
 
-The first step is to call the central factory in order to create the logger.
+The following call will return a log writer instance.
 ```ABAP
 DATA(logger) = /usi/cl_bal_factory=>get_instance( )->create_new_logger( i_log_object  = 'ZMY_REPORT'
                                                                         i_sub_object  = 'DELETE_USER'
@@ -26,7 +26,7 @@ DATA(logger) = /usi/cl_bal_factory=>get_instance( )->create_new_logger( i_log_ob
 | i_sub_object  | Depends on <br />i_log_object | Subobject   |
 | i_external_id | no                            | Should be used whenever possible to make searching for logs easier.<br /><br />Should be the technical ID  of the processed object. |
 
-Log object and sub object are defined in transaction **SLG0**.
+Log object and sub object are defined in transaction ``SLG0``.
 
 Log objects may or may not have subobjects - this is up to the person customizing them. But there is a catch, one needs to know: If a log object has subobjects, using them becomes **MANDATORY**!
 
