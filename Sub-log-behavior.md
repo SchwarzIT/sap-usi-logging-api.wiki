@@ -8,8 +8,8 @@ Maintained via: ``SM30``
 Generally, the API prevents log fragmentation to simplify support. The underlying concept is explained [here][ONE_LOG].
 
 Log fragmentation can be prevented in different ways:
-- Reuse: A log writer, once created, can be reused everywhere so that all API consumers write to the same log.
-- Linking: Each consumer creates its own log writer, and the logs are linked via trace messages that allow navigation between them.
+- **Reuse**: A log writer, once created, can be reused everywhere so that all API consumers write to the same log.
+- **Linking**: Each consumer creates its own log writer, and the logs are linked via trace messages that allow navigation between them.
 
 The desired behavior can be configured in this table.
 
