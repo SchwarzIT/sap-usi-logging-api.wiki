@@ -4,6 +4,7 @@
 [CUST_LGLV_PROD]: ./Product-specific-Log-Level
 [CUST_LGLV_USER]: ./User-specific-Log-Level
 [CUST_LGLV_CLNT]: ./Client-specific-Log-Level
+[CUST_SLOG_BEHA]: ./Sub-log-behavior
 
 [CONCEPT_ROOT]:   ./Central-Concepts
 [CONCEPT_ONELOG]: ./One-Log
@@ -31,9 +32,10 @@ Log object and sub object are defined in transaction ``SLG0``.
 Log objects may or may not have subobjects - this is up to the person customizing them. But there is a catch, one needs to know: If a log object has subobjects, using them becomes **MANDATORY**!
 
 # Regular behavior
-The method creates a new log writer instance.
+The method either creates a new log writer instance or returns an existing logger. The behavior depends on the customizing: [Customizing][CUST_ROOT] -> [Sub log behavior][CUST_SLOG_BEHA]
 
-If previously created log writer instances are still active, the latest instance becomes the parent of the new logger. The settings of the child logger might be partly inherited from the parent logger.
+If a new logger is created and another logger already exists, the old logger will become the parent of the new one. The settings of the child logger will be partly inherited from the parent logger in that case.
+
 | Setting | Behavior |
 | ------- | -------- |
 | Auto save package size| Taken from parent, if:<br /><ul><li>not zero (0 = deactivated)</li><li>Smaller value than from child logger customizing</li></ul> |
@@ -41,7 +43,7 @@ If previously created log writer instances are still active, the latest instance
 | Retention time in days | Highest value (parent/child) wins. |
 | No early deletion | True, if parent or child do not allow an early deletion. |
 
-Trace messages will be added to both loggers and their data containers will provide the navigation to the parent and child logs (see: [Central Concepts][CONCEPT_ROOT] -> [One Log][CONCEPT_ONELOG]).
+When a child logger is created, trace messages will be added to both loggers and their data containers will provide a navigation between the two logs (see: [Central Concepts][CONCEPT_ROOT] -> [One Log][CONCEPT_ONELOG]).
 
 # Error handling
 Passing an invalid combination of log object and subobject will make the factory use a valid fallback instead.
