@@ -45,9 +45,10 @@ Currently four different behaviors are available.
 # Dependencies
 Linking logs via trace messages will only work, if the data containers ``/USI/CL_BAL_DC_PARENT_LOG`` and ``/USI/CL_BAL_DC_CHILD_LOG`` are relevant on log level 1!
 
-A description of that customizing can be found here: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Relevant Data containers][CUST_LGLV_DCON]
+A description of that customizing can be found here:<br />
+[Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Relevant Data containers][CUST_LGLV_DCON]
 
-The recommended settings can be taken from the installation guide.
+The recommended settings can be taken from the installation guide.<br />
 [Installation Guide][INST_ROOT] -> [Maintain Basic Customizing][INST_CUST]
 
 # Defaults
