@@ -1,12 +1,12 @@
 <!-- Links used on this page (Declaration) -->
-[CUST_GENE_INFO]: ./General-Information
-[ONE_LOG]:        ./One-Log
-[CREATE_LOGGER]:  ./Create-a-logger
+[CUST_GENE_INFO]:   ./General-Information
+[CONCEPT_ONELOG]:   ./One-Log
+[GET_STARTED_CREA]: ./Create-a-logger
 
 Table name:     ``/USI/BAL_SL_BEHA``<br />
 Maintained via: ``SM30``
 
-Generally, the API prevents log fragmentation to simplify support. The underlying concept is explained [here][ONE_LOG].
+Generally, the API prevents log fragmentation to simplify support. The underlying concept is explained [here][CONCEPT_ONELOG].
 
 Log fragmentation can be prevented in different ways:
 - **Reuse**: A log writer, once created, can be reused everywhere so that all API consumers write to the same log.
@@ -14,7 +14,7 @@ Log fragmentation can be prevented in different ways:
 
 The desired behavior for each log object and sub-object can be configured in this table.
 
-The settings are evaluated whenever a [new log writer][CREATE_LOGGER] is requested from the factory.
+The settings are evaluated whenever a [new log writer][GET_STARTED_CREA] is requested from the factory.
 
 # Structure
 The structure of all customizing tables has been documented in a unified format. 
