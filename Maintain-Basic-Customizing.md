@@ -5,7 +5,7 @@
 [CUST_LGLV_PROD]: ./Product-specific-Log-Level
 [CUST_LGLV_DCON]: ./Relevant-Data-Containers
 [CUST_LGLV_RTIM]: ./Retention-Time
-
+[CUST_SLOG_BEHA]: ./Sub-log-behavior
 
 
 
@@ -55,3 +55,9 @@ Details: [Customizing][CUST_ROOT] -> [Log Levels][CUST_LGLV_MAIN] -> [Retention 
 | 4         |            |            | 14             |                 |
 | 5         |            |            | 14             |                 |
 | 6         |            |            | 7              |                 |
+
+# /USI/BAL_SL_BEHA
+Details: [Customizing][CUST_ROOT] -> [Sub log behavior][CUST_SLOG_BEHA]
+| LOG_OBJECT | SUB_OBJECT | BEHAVIOR |
+| ---------- | ---------- | -------- |
+|            |            | 0        |
