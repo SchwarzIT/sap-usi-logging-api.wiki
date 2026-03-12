@@ -15,4 +15,4 @@ DATA(logger) = /usi/cl_bal_factory=>get_instance( )->get_existing_logger( ).
 Returns the latest log writer instance created by the factory.
 
 # Error handling
-If - for some reason - the logger has not yet been initialized, the method will internally create a new logger and bind the singleton. It will use the default log object (see: [Troubleshooting][TRBL_SHTG_MAIN] -> [Log cannot be found][TRBL_SHTG_NFND]) to do so.
+If - for some reason - the logger has not yet been initialized, the method will internally create a new logger. It will use the default log object (see: [Troubleshooting][TRBL_SHTG_MAIN] -> [Log cannot be found][TRBL_SHTG_NFND]) to do so.
